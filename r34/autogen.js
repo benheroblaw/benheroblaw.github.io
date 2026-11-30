@@ -166,7 +166,19 @@ let autogen_blue_archive = [
 
 let autogen_bocchi = [
   header2("Images") +
+  linkedImage('/r34/bocchi/0aef6c0e916ba25f8d518ab8430f4882.webp') +
+  linkedImage('/r34/bocchi/25ea31eca3e7730b68688b13d26d553f.webp') +
+  linkedImage('/r34/bocchi/285d44eb0d0207253b831574b09f969c.webp') +
+  linkedImage('/r34/bocchi/2e9cb2a2c681fccc1acd199e59aa9909.webp') +
+  linkedImage('/r34/bocchi/2ed821c3719c593d14b59d1062f3899d.webp') +
+  linkedImage('/r34/bocchi/3cfae79a825c64ad24b2be6435813893.webp') +
   linkedImage('/r34/bocchi/405844e9af84cd81bc08b5d13b998031.webp') +
+  linkedImage('/r34/bocchi/60879ee5a98f86b975f009a329cbc13f.webp') +
+  linkedImage('/r34/bocchi/6bf6e9d57763d65effd91f29823acc16.webp') +
+  linkedImage('/r34/bocchi/a241370dc160bf79f2bea8a60551e4f5.webp') +
+  linkedImage('/r34/bocchi/a684b396bca31006b65a4a7f7886c252.webp') +
+  linkedImage('/r34/bocchi/a9cee51611cd85ef3ee419c8bcd9ddd6.webp') +
+  linkedImage('/r34/bocchi/b0b29e2e45d9d7b33a716302264e8da8.webp') +
   linkedImage('/r34/bocchi/dfda0c36aeb4dc2f926c9fb3cd530887b22ae723.webp') +
   "",
 
