@@ -1538,22 +1538,33 @@ document.addEventListener("DOMContentLoaded", function() {
 
 window.addEventListener('load', () => {
   // addSidebar(pornSidebar)
-  // tesLog('removing load screen')
   // try {clearInterval()}
   // catch {}
   try {
     setTimeout(() => {
-      gewi('load').remove();
-      try {qSel('.loading').remove()}
-      catch {}
+      try {
+        if (window.location.href.indexOf('http://localhost:8001') > -1) {
+        tesLog('removing load screen')
+        }
+        gewi('load').remove();
+      }
+      catch {
+        tesLog("no element with id \"load\", removing element with class \"loading\"...")
+        try {
+          qSel('.loading').remove()
+        }
+        catch {
+          tesLog("no element with class \"loading\"")
+        }
+      }
     }, 250)
   }
   catch {}
 
 })
 
-if (window.location.href.indexOf('http://localhost:8001') > 0) {
-  console.clear()
+if (window.location.href.indexOf('http://localhost:8001') > -1) {
+  // console.clear()
 }
 
 // javascript:( function () {document.getElementById("load").style.width = "0%"; document.getElementById("load").style.height = "0%";})

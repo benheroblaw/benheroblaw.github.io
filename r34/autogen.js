@@ -844,16 +844,12 @@ let autogen_irl = [
   linkedImage('/r34/irl/e2a1532d8d4e17375731_small.webp') +
   "",
 
-  header2("Video 1") +
+  header2("Videos") +
   linkedVideo('/r34/irl/8229c832cddcd9c892e40eb2e04fa690.mp4') +
   linkedVideo('/r34/irl/alizevert.bsky.social-3mosy7x6kzk2x.mp4') +
   linkedVideo('/r34/irl/alizevert.bsky.social-3mr3sr7e4v226.mp4') +
   linkedVideo('/r34/irl/lewdevii.bsky.social-3mc5hfijaw22b.mp4') +
   linkedVideo('/r34/irl/lewdevii.bsky.social-3mf636u7avk2b.mp4') +
-  linkedVideo('/r34/irl/rayraysugarbutt.bsky.social-3n2eyinatyc2x.mp4') +
-"",
-
-header2("Video 2") +
   "",
 
 ]
@@ -1656,6 +1652,7 @@ let autogen_unsorted = [
   "",
 
   header2("GIFs") +
+  pausingGif('/r34/unsorted/gifs/first_image/2de750953793709559a85c43098b8104.webp', '/r34/unsorted/gifs/2de750953793709559a85c43098b8104.gif') +
   pausingGif('/r34/unsorted/gifs/first_image/86d2fdf63fc39c1d6741fbb2ab22608a335504db.webp', '/r34/unsorted/gifs/86d2fdf63fc39c1d6741fbb2ab22608a335504db.gif') +
   pausingGif('/r34/unsorted/gifs/first_image/ngbbs3b00af4539889.webp', '/r34/unsorted/gifs/ngbbs3b00af4539889.gif') +
   "",
@@ -1854,9 +1851,16 @@ let autogen_xenopavilia = [
 ]
 
 let autogen_xxx = [
+  header2("Images") +
+  linkedImage('/r34/xxx/1f9b5c72c9952cee389509919997b153.webp') +
+  "",
+
   header2("Videos") +
   linkedVideo('/r34/xxx/4gV-RaIL-cropped.mp4') +
   linkedVideo('/r34/xxx/7f9a80477da9b79257c612642fa7843a.mp4') +
+  linkedVideo('/r34/xxx/rayraysugarbutt.bsky.social-3myvazcla3c2i.mp4') +
+  linkedVideo('/r34/xxx/rayraysugarbutt.bsky.social-3n2eyinatyc2x.mp4') +
+  linkedVideo('/r34/xxx/rayraysugarbutt.bsky.social-3n2mnr7uzrs2v.mp4') +
   "",
 
 ]
