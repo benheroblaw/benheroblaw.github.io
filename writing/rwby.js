@@ -275,6 +275,34 @@ let rwby_DRAFT = [
     )
   ),
 
+  chapter("2.2", "<span class=\"ruby\">Ruby</span>",
+    paragraph(
+      `<span class="ruby">People are such difficult things to understand. I know from all my work on machinery that there's some way everything fits together, each cog has another that it meshes with, or a rod for it to turn. People are such complicated machines, each built slightly differently, or maybe not slight at all. Each with a common blueprint, one of two.
+
+      I, on the other hand, was designed with something other than these two. A third blueprint, maybe, or perhaps a faulty memory of one.
+
+      I work differently than other people, most are one of two types of gears that mesh with both their type and the other, but I haven't quite found anyone that I fully mesh with. Tiny differences in tooth size, circumference, something.
+
+      And the girl circling me in this arena puts my <i>difference</i> into stark relief.
+
+      I walk loosely, demon grin on my face, twirling my Crescent Rose like a baton. Red cloak fluttering around my black-clad body, only hands and face uncovered.
+
+      The girl is wearing a white dress, holding a sword to my scythe, stern look and firm, practiced stance making her seem almost as unpleasant as she is to be around.
+
+      <span class="ruby-speaking">“Are you going to attack?”</span> I drawl, taking pleasure in her grimace, <span class="ruby-speaking">“or are we going to walk circles all day?”</span>
+
+      <span class="weiss">“Stop talking!”</span> she snaps, throwing another wild slash that I float around, waiting till the very last second, smiling all the while.
+
+      I consider her request for a quick second before dismissing it, <span class="ruby-speaking">“Nah, you're so much more fun pissed.”</span>
+
+      She responds with a frenzied series of slashes, all missing me as I dance through her flurry of anger in revelry.
+
+      And only one thing occurs to me: <i>Does it matter if I'm crazy?</i>
+
+      Battle makes me come alive, stokes the hidden embers in my heart and gives the resulting flame a use. In combat, I can reveal everything buried, I can act as though I'm playing my favorite game of life and death. And my lack of fear makes me a demon, a devil, something other than human. I know what a human is supposed to be, how they act, and that how I am is something else.</span>`
+    )
+  )
+
 ]
 
 let bumblebee_DRAFT = [
@@ -442,4 +470,6 @@ let bumblebee_omegaverse_DRAFT = [
 let rwby = [
   rwby_DRAFT[5],
   rwby_DRAFT[6],
+  rwby_DRAFT[7],
+  rwby_DRAFT[10],
 ]
