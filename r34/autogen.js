@@ -1,60 +1,55 @@
 var br = '<br>'
 let autogen_pages = [
   header1('Autogen') +
-  '<span class="blue" onclick=\'addSidebar(pornSidebar)\' style="text-decoration: underline #0ff; cursor: pointer;"><span>Back</span></span>' + br + br +  addLink('/r34/.autogen/01chairat.html', '01chairat') +
-  addLink('/r34/.autogen/argonchann.html', 'argonchann') +
-  addLink('/r34/.autogen/audio.html', 'audio') +
-  addLink('/r34/.autogen/beat-banger.html', 'beat-banger') +
-  addLink('/r34/.autogen/beckymastery.html', 'beckymastery') +
-  addLink('/r34/.autogen/blue-archive.html', 'blue-archive') +
-  addLink('/r34/.autogen/bocchi.html', 'bocchi') +
-  addLink('/r34/.autogen/bonkge.html', 'bonkge') +
-  addLink('/r34/.autogen/cavestory.html', 'cavestory') +
-  addLink('/r34/.autogen/comics.html', 'comics') +
-  addLink('/r34/.autogen/creators.html', 'creators') +
-  addLink('/r34/.autogen/ddlc.html', 'ddlc') +
-  addLink('/r34/.autogen/deltarune.html', 'deltarune') +
-  addLink('/r34/.autogen/dragon-maid.html', 'dragon-maid') +
-  addLink('/r34/.autogen/edith-is-dead.html', 'edith-is-dead') +
-  addLink('/r34/.autogen/enrane.html', 'enrane') +
-  addLink('/r34/.autogen/guilty-gear.html', 'guilty-gear') +
-  addLink('/r34/.autogen/hard-degen.html', 'hard-degen') +
-  addLink('/r34/.autogen/hentai.html', 'hentai') +
-  addLink('/r34/.autogen/hololive.html', 'hololive') +
-  addLink('/r34/.autogen/hoyo.html', 'hoyo') +
-  addLink('/r34/.autogen/ia.html', 'ia') +
-  addLink('/r34/.autogen/irl.html', 'irl') +
-  addLink('/r34/.autogen/khartemis.html', 'khartemis') +
-  addLink('/r34/.autogen/limebreaker.html', 'limebreaker') +
-  addLink('/r34/.autogen/mario.html', 'mario') +
-  addLink('/r34/.autogen/new-folder.html', 'new-folder') +
-  addLink('/r34/.autogen/onigiriarts.html', 'onigiriarts') +
-  addLink('/r34/.autogen/overwatch.html', 'overwatch') +
-  addLink('/r34/.autogen/phub.html', 'phub') +
-  addLink('/r34/.autogen/pngs.html', 'pngs') +
-  addLink('/r34/.autogen/pokemon.html', 'pokemon') +
-  addLink('/r34/.autogen/puddingDraws.html', 'puddingDraws') +
-  addLink('/r34/.autogen/puppysnackz.html', 'puppysnackz') +
-  addLink('/r34/.autogen/pvz.html', 'pvz') +
-  addLink('/r34/.autogen/raikissu.html', 'raikissu') +
-  addLink('/r34/.autogen/raincoatpyro.html', 'raincoatpyro') +
-  addLink('/r34/.autogen/roblox.html', 'roblox') +
-  addLink('/r34/.autogen/rouge.html', 'rouge') +
-  addLink('/r34/.autogen/sailor-moon.html', 'sailor-moon') +
-  addLink('/r34/.autogen/sep.html', 'sep') +
-  addLink('/r34/.autogen/shantae.html', 'shantae') +
-  addLink('/r34/.autogen/shibby.html', 'shibby') +
-  addLink('/r34/.autogen/tenk.html', 'tenk') +
-  addLink('/r34/.autogen/terraria.html', 'terraria') +
-  addLink('/r34/.autogen/touhou.html', 'touhou') +
-  addLink('/r34/.autogen/trance_delightful.html', 'trance_delightful') +
-  addLink('/r34/.autogen/umamusume.html', 'umamusume') +
-  addLink('/r34/.autogen/unsorted.html', 'unsorted') +
-  addLink('/r34/.autogen/vocaloid.html', 'vocaloid') +
-  addLink('/r34/.autogen/xenopavilia.html', 'xenopavilia') +
-  addLink('/r34/.autogen/xxx.html', 'xxx') +
-  addLink('/r34/.autogen/zko.html', 'zko') +
-  addLink('/r34/.autogen/zonkpunch.html', 'zonkpunch') +
+  '<span class="blue" onclick=\'addSidebar(pornSidebar)\' style="text-decoration: underline #0ff; cursor: pointer;"><span>Back</span></span>' + br + br +  addLink('/r34/autogen/01chairat.html', '01chairat') +
+  addLink('/r34/autogen/argonchann.html', 'argonchann') +
+  addLink('/r34/autogen/audio.html', 'audio') +
+  addLink('/r34/autogen/beat-banger.html', 'beat-banger') +
+  addLink('/r34/autogen/beckymastery.html', 'beckymastery') +
+  addLink('/r34/autogen/blue-archive.html', 'blue-archive') +
+  addLink('/r34/autogen/bocchi.html', 'bocchi') +
+  addLink('/r34/autogen/bonkge.html', 'bonkge') +
+  addLink('/r34/autogen/cavestory.html', 'cavestory') +
+  addLink('/r34/autogen/ddlc.html', 'ddlc') +
+  addLink('/r34/autogen/deltarune.html', 'deltarune') +
+  addLink('/r34/autogen/dragon-maid.html', 'dragon-maid') +
+  addLink('/r34/autogen/edith-is-dead.html', 'edith-is-dead') +
+  addLink('/r34/autogen/guilty-gear.html', 'guilty-gear') +
+  addLink('/r34/autogen/hard-degen.html', 'hard-degen') +
+  addLink('/r34/autogen/hentai.html', 'hentai') +
+  addLink('/r34/autogen/hololive.html', 'hololive') +
+  addLink('/r34/autogen/hoyo.html', 'hoyo') +
+  addLink('/r34/autogen/irl.html', 'irl') +
+  addLink('/r34/autogen/khartemis.html', 'khartemis') +
+  addLink('/r34/autogen/limebreaker.html', 'limebreaker') +
+  addLink('/r34/autogen/mario.html', 'mario') +
+  addLink('/r34/autogen/new-folder.html', 'new-folder') +
+  addLink('/r34/autogen/onigiriarts.html', 'onigiriarts') +
+  addLink('/r34/autogen/overwatch.html', 'overwatch') +
+  addLink('/r34/autogen/phub.html', 'phub') +
+  addLink('/r34/autogen/pokemon.html', 'pokemon') +
+  addLink('/r34/autogen/puddingDraws.html', 'puddingDraws') +
+  addLink('/r34/autogen/puppysnackz.html', 'puppysnackz') +
+  addLink('/r34/autogen/pvz.html', 'pvz') +
+  addLink('/r34/autogen/raikissu.html', 'raikissu') +
+  addLink('/r34/autogen/raincoatpyro.html', 'raincoatpyro') +
+  addLink('/r34/autogen/roblox.html', 'roblox') +
+  addLink('/r34/autogen/rouge.html', 'rouge') +
+  addLink('/r34/autogen/sailor-moon.html', 'sailor-moon') +
+  addLink('/r34/autogen/sep.html', 'sep') +
+  addLink('/r34/autogen/shantae.html', 'shantae') +
+  addLink('/r34/autogen/shibby.html', 'shibby') +
+  addLink('/r34/autogen/tenk.html', 'tenk') +
+  addLink('/r34/autogen/terraria.html', 'terraria') +
+  addLink('/r34/autogen/touhou.html', 'touhou') +
+  addLink('/r34/autogen/trance_delightful.html', 'trance_delightful') +
+  addLink('/r34/autogen/umamusume.html', 'umamusume') +
+  addLink('/r34/autogen/unsorted.html', 'unsorted') +
+  addLink('/r34/autogen/vocaloid.html', 'vocaloid') +
+  addLink('/r34/autogen/xenopavilia.html', 'xenopavilia') +
+  addLink('/r34/autogen/xxx.html', 'xxx') +
+  addLink('/r34/autogen/zko.html', 'zko') +
+  addLink('/r34/autogen/zonkpunch.html', 'zonkpunch') +
   ""
   + br + br
 ]
@@ -267,12 +262,6 @@ header2("Video 2") +
 
 ]
 
-let autogen_comics = [
-]
-
-let autogen_creators = [
-]
-
 let autogen_ddlc = [
   header2("Images") +
   linkedImage('/r34/ddlc/30635c4327fe3ea42625ad7f95c30576.webp') +
@@ -419,9 +408,6 @@ let autogen_edith_is_dead = [
   linkedVideo('/r34/edith-is-dead/edith-is-dead.bsky.social-3m2osj6zgg22q.mp4') +
   "",
 
-]
-
-let autogen_enrane = [
 ]
 
 let autogen_guilty_gear = [
@@ -823,9 +809,6 @@ header2("Video 2") +
 
 ]
 
-let autogen_ia = [
-]
-
 let autogen_irl = [
   header2("Images") +
   linkedImage('/r34/irl/0f1982d1-992e-8be8-1229-5afcd908e142.webp') +
@@ -844,12 +827,16 @@ let autogen_irl = [
   linkedImage('/r34/irl/e2a1532d8d4e17375731_small.webp') +
   "",
 
-  header2("Videos") +
+  header2("Video 1") +
   linkedVideo('/r34/irl/8229c832cddcd9c892e40eb2e04fa690.mp4') +
   linkedVideo('/r34/irl/alizevert.bsky.social-3mosy7x6kzk2x.mp4') +
   linkedVideo('/r34/irl/alizevert.bsky.social-3mr3sr7e4v226.mp4') +
+  linkedVideo('/r34/irl/alizevert.bsky.social-3mzk5cdujzs23.mp4') +
   linkedVideo('/r34/irl/lewdevii.bsky.social-3mc5hfijaw22b.mp4') +
   linkedVideo('/r34/irl/lewdevii.bsky.social-3mf636u7avk2b.mp4') +
+"",
+
+header2("Video 2") +
   "",
 
 ]
@@ -1019,17 +1006,6 @@ header2("Video 3") +
 
 ]
 
-let autogen_pngs = [
-  header2("Images") +
-  linkedImage('/r34/pngs/favicon-2.webp') +
-  linkedImage('/r34/pngs/favicon-3.webp') +
-  linkedImage('/r34/pngs/favicon-4.webp') +
-  linkedImage('/r34/pngs/favicon-terra.webp') +
-  linkedImage('/r34/pngs/favicon.webp') +
-  "",
-
-]
-
 let autogen_pokemon = [
   header2("Images") +
   linkedImage('/r34/pokemon/360fbc2ce01dc363b4212f15bc342e86.webp') +
@@ -1140,6 +1116,18 @@ let autogen_puddingDraws = [
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3ms4vxwa7gs2w.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3mse3ozd5ss23.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3msg7jrtwo22m.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3mzyeiuqfvk25.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n25dozhl722h.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2cnevsmbc2r.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2jzyjqbuc2s-1.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2jzyjqbuc2s-2.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2jzyjqbuc2s-3.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2ojly5gns22.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2okkirxpk22.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2olmwuuq222.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2rcrann4c2u.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n35k6uerls2o.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n3ab7jlvds2s.webp') +
   "",
 
 ]
@@ -1290,6 +1278,11 @@ let autogen_puppysnackz = [
 ]
 
 let autogen_pvz = [
+  header2("GIFs") +
+  pausingGif('/r34/pvz/gifs/first_image/IMG_9101.GIF', '/r34/pvz/gifs/IMG_9101.GIF') +
+  pausingGif('/r34/pvz/gifs/first_image/IMG_9102.GIF', '/r34/pvz/gifs/IMG_9102.GIF') +
+  "",
+
 ]
 
 let autogen_raikissu = [

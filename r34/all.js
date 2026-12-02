@@ -602,11 +602,6 @@ let all = [
   linkedImage('/r34/onigiriarts/onigiriarts.bsky.social-3mkhvhgzdgk2e-3.webp') +
   linkedImage('/r34/onigiriarts/onigiriarts.bsky.social-3mkhvhgzdgk2e-4.webp') +
   linkedImage('/r34/onigiriarts/onigiriarts.bsky.social-3mkhvibdybk2e-1.webp') +
-  linkedImage('/r34/pngs/favicon-2.webp') +
-  linkedImage('/r34/pngs/favicon-3.webp') +
-  linkedImage('/r34/pngs/favicon-4.webp') +
-  linkedImage('/r34/pngs/favicon-terra.webp') +
-  linkedImage('/r34/pngs/favicon.webp') +
   linkedImage('/r34/pokemon/360fbc2ce01dc363b4212f15bc342e86.webp') +
   linkedImage('/r34/pokemon/G3MFbz6bwAAm01u.webp') +
   linkedImage('/r34/pokemon/G3WcwL_a8AIRVxk.webp') +
@@ -683,6 +678,18 @@ let all = [
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3ms4vxwa7gs2w.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3mse3ozd5ss23.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3msg7jrtwo22m.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3mzyeiuqfvk25.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n25dozhl722h.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2cnevsmbc2r.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2jzyjqbuc2s-1.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2jzyjqbuc2s-2.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2jzyjqbuc2s-3.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2ojly5gns22.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2okkirxpk22.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2olmwuuq222.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2rcrann4c2u.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n35k6uerls2o.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n3ab7jlvds2s.webp') +
   linkedImage('/r34/puppysnackz/puppysnackz.bsky.social-3lybab362rs2d.webp') +
   linkedImage('/r34/puppysnackz/puppysnackz.bsky.social-3lyiyqioyhk2q.webp') +
   linkedImage('/r34/puppysnackz/puppysnackz.bsky.social-3lykr3bncv22f-1.webp') +

@@ -46,7 +46,7 @@ var pornSidebar = `\
   <a class="blue" href="/r34/audio.html"><span>Audio</span></a><br>\
   <a class="blue" href="/r34/shibby.html"><span>shibby</span></a><br><br>\
   <button onclick="location.reload(true)">ctrl+f5</button><br><br>\
-  <span class="hidden", style="color: #111;" onclick="window.open('/r34/ia/ai.html', '_self')">ai</span><br>
+  <span class="hidden", style="color: #111;" onclick="window.open('/r34/.ia/ai.html', '_self')">ai</span><br>
   <span class="hidden", style="color: #111;" onclick="window.open('/r34/files.html', '_self')">Files</span>
 `
 var artistSidebar = `
@@ -84,8 +84,8 @@ var dragonSidebar = '<h1>Viewers</h1>'
 
 var aiSidebar = `
     <h1>viewers</h1>
-    <a href="/r34/ia/bocchi/bocchi-ai-viewer.html">bocchi</a><br>
-    <a href="/r34/ia/vocaloid/ai-miku-viewer.html">miku</a>
+    <a href="/r34/.ia/bocchi/bocchi-ai-viewer.html">bocchi</a><br>
+    <a href="/r34/.ia/vocaloid/ai-miku-viewer.html">miku</a>
 `
 
 var puppySidebar = `
@@ -1391,7 +1391,7 @@ document.addEventListener("DOMContentLoaded", function() {
     }, 100);
   }
 
-  if (window.location.pathname.indexOf('/r34/ia/') > -1) {
+  if (window.location.pathname.indexOf('/r34/.ia/') > -1) {
     console.log('no fun background for you :(');
     qSel('body').style.background = 'black'
     promiseLoadScript('/r34/porn.js').then(addSidebar(pornSidebar, aiSidebar))
