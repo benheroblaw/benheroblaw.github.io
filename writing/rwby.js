@@ -291,7 +291,7 @@ let rwby_DRAFT = [
 
       <span class="ruby-speaking">“Are you going to attack?”</span> I drawl, taking pleasure in her grimace, <span class="ruby-speaking">“or are we going to walk circles all day?”</span>
 
-      <span class="weiss">“Stop talking!”</span> she snaps, throwing another wild slash that I float around, waiting till the very last second, smiling all the while.
+      <span class="weiss">“Stop <i>talking</i>!”</span> she snaps, throwing another wild slash that I float around, waiting till the very last second, smiling all the while.
 
       I consider her request for a quick second before dismissing it, <span class="ruby-speaking">“Nah, you're so much more fun pissed.”</span>
 
@@ -299,7 +299,23 @@ let rwby_DRAFT = [
 
       And only one thing occurs to me: <i>Does it matter if I'm crazy?</i>
 
-      Battle makes me come alive, stokes the hidden embers in my heart and gives the resulting flame a use. In combat, I can reveal everything buried, I can act as though I'm playing my favorite game of life and death. And my lack of fear makes me a demon, a devil, something other than human. I know what a human is supposed to be, how they act, and that how I am is something else.</span>`
+      Battle makes me come alive, stokes the hidden embers in my heart and gives the resulting flame a use. In combat, I can reveal everything buried, I can act as though I'm playing my favorite game of life and death. And my lack of fear makes me a demon, a devil, something other than human. I know what a human is supposed to be, how they act, and that how I am is something else.
+
+      Battle requires no boxes to fit yourself into, no need to match requirements or be labelled as something unpleasant. You are judged on your movement, your ability to block and counter, your reaction to an attack. Battle is freeing, in a way nothing else has been. I am neither boy nor girl, I am a demon, I am the devil. I am not bound by the chains of humanity, manners, and presentation.
+
+      The art of battle allows one to be inhuman, to show oneself fully. I am but a simple opponent, albeit a strange one who takes joy in fighting.
+
+      This girl treats battle like a competition, eager to come out on top. She has no vision. Combat is so much more than <i>winner</i> and <i>loser</i>.
+
+      So I twirl around her, weave around her sword as if I am dancing. I taunt her, poke her with just how much I refuse to care about winning. And it pisses her off like I've stabbed her dog.
+
+      I must tend her flame, add kindling of words and light it with my revelry. She burns, angry, enraged, and this is what I live for.
+
+      I twist around a stab, take her shoulders, spin her like a top. She lashes back, another flurry of precise attacks that I'm impressed she can manage through all the red I've cast across her vision.
+
+      A laugh crawls out of my chest, a hysterical hyena's sound as I slip just out of the way of a slash, avoid a stab by the thickness of my shirt, grab her wrist, drag her as a participant in my ecstasy. She rips her arm away.
+
+      <span class="ruby-speaking">“What, is someone <i>mad?</i>”</span></span>`
     )
   )
 

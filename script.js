@@ -101,8 +101,9 @@ ${addlink('/r34/xxx/ceiling-and-treatment.html', 'comic')}
 `
 
 var dokiSidebar = header1('Comics') +
+addLink('/r34/ddlc/doki-doki-skinny-dipping-club-color.html', 'Doki Doki Skinny Dipping Club (Colorized)') +
 addLink('/r34/ddlc/doki-doki-skinny-dipping-club.html', 'Doki Doki Skinny Dipping Club') +
-addLink('/r34/ddlc/doki-doki-skinny-dipping-club-color.html', 'Doki Doki Skinny Dipping Club (Colorized)')
+""
 
 var program = [
     '(^///^) ',
@@ -1549,13 +1550,14 @@ window.addEventListener('load', () => {
         gewi('load').remove();
       }
       catch {
-        tesLog("no element with id \"load\", removing element with class \"loading\"...")
-        try {
-          qSel('.loading').remove()
-        }
-        catch {
-          tesLog("no element with class \"loading\"")
-        }
+        tesLog("no element with id \"load\"")
+      }
+      try {
+        tesLog("removing element with class \"loading\"...")
+        qSel('.loading').remove()
+      }
+      catch {
+        tesLog("no element with class \"loading\"")
       }
     }, 250)
   }

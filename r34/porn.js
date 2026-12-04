@@ -4,7 +4,7 @@ function pausingGif(firstFrame='', gif='') {
   return output
 }
 
-var irl = [`\
+let irl = [`\
   <p>lilykoti<br>\
   <video preload="auto" controls src="/r34/phub/large/[pornhubdownloader.io]_720P_4000K_438382601.mp4">no porn for you :(</video>\
   <video preload="auto" controls src="/r34/phub/large/Hentai Handjob and Titfuck.mp4">no porn for you :(</video>\
@@ -70,7 +70,7 @@ var irl = [`\
   `
 ]
 
-var audio = [
+let audio = [
   `<h2>Video 1</h2>\
   <video title="ear licking" controls src="audio/[PornhubFans 720p] Minibun ASMR Roleplay - [F4A] Wet and Tingly Double Ear Licking - NSFW 3Dio Egirl Audio -  Horny Ani.mp4">no porn for you :(</video>\
   <video title="sex workout" controls src="audio/[pornhubdownloader.io]_720P_4000K_449873031.mp4">no porn for you :(</video>\
@@ -130,7 +130,7 @@ var audio = [
   `
 ]
 
-var belle_boob_contest_grid = [
+let belle_boob_contest_grid = [
   "<link rel=\"icon\" href=\"/icons/story.png\">\
   <style>.grid {display: grid; grid-template-columns: auto auto auto; padding: 10px; background-color: dodgerblue; position: absolute; right: 25px; width: 95vw} .grid>div, .grid>p {background-color: #fff; border: 1px solid black; padding: 10px; text-indent: 0; text-align: center;}</style> \
   <div class=`grid` id=`char`>\
@@ -150,7 +150,7 @@ var belle_boob_contest_grid = [
 
 ]
 
-var belle_boob_contest_table = [
+let belle_boob_contest_table = [
   "<link rel=\"icon\" href=\"/icons/story.png\">\
   <style>\
   table, th, td {\
@@ -195,7 +195,7 @@ var belle_boob_contest_table = [
 
 ]
 
-var belle_boob_contest_text = [
+let belle_boob_contest_text = [
   "<link rel=\"icon\" href=\"/icons/story.png\">\
   <div class=`background`>\
     <p></p>\
@@ -224,10 +224,10 @@ var belle_boob_contest_text = [
 
 ]
 
-var belle_boob_contest = belle_boob_contest_table
+let belle_boob_contest = belle_boob_contest_table
 
 
-var brMigu = [
+let brMigu = [
   '8e729b2c1d74a5a6b7a75c428f9441cb.webp', // 1
   'de87fdef8dfa5f55c9eb3c58396d3fa1.webp', // 2
   '5050d7f4ca2ee35e347d871b79a5661d.webp', // 3
@@ -438,7 +438,7 @@ let miku = [
   `trans teto is best teto<br>
   <img src="/icons/transteto.svg" style="width: 4rem; border: none">`,
 ]
-var brMiku = [
+let brMiku = [
   header2('Images')+
   `<link rel="icon" href="/icons/brmikuSelected.svg">
   ${ah2('Images')}
@@ -573,7 +573,7 @@ ${addLink('/r34/puppysnackz.html', 'Puppysnackz')}<br>
 `
 ]
 
-// var pornSidebar = `\
+// let pornSidebar = `\
 //    <h1><a href="/r34/r34.html"><span style="color: white;">prawns</span></a></h1>\
 //    <a href="all.html" class="red"><span>all</span></a><br>\
 //    <a class="blue" href="assets.html"><span>assets</span></a><br>\
@@ -599,13 +599,13 @@ ${addLink('/r34/puppysnackz.html', 'Puppysnackz')}<br>
 //    <a class="hidden", style="color: #111;" href="files.html">Files</a>\
 // `
 
-var zonkpunch = [
+let zonkpunch = [
   linkVideo("/r34/zonkpunch/dee437966e9c80f167b2a03968b0e6e2.mp4")
   ,
 
 ]
 
-var hoyo = [
+let hoyo = [
 
   `<br>\
   <a href="/r34/hoyo/36119d73bf0a840174e9dd5e7092a57c.webp"><img src="/r34/hoyo/36119d73bf0a840174e9dd5e7092a57c.webp"></a>\
@@ -650,9 +650,9 @@ var hoyo = [
 
 ]
 
-var br = `<br>`
+let br = `<br>`
 
-var curly = [
+let curly = [
   `\
   <video preload="auto" controls src="/r34/cavestory/64d0303a36e502580a6116859400420a.mp4">no porn for you :(</video>\
   <video preload="auto" controls src="/r34/cavestory/8e800b0dc0e00960d547bbb60f1e4e43.mp4">no porn for you :(</video>\
@@ -707,12 +707,12 @@ var curly = [
   `,
 ]
 
-var caveSidebar = `\
+let caveSidebar = `\
   <h1>Viewers</h1>\
   <a href="/r34/cavestory/curly.html">curly</a>\
 `
 
-var cavenonfinal = [
+let cavenonfinal = [
 
   "<br>\
   <div class=`background`>\
@@ -841,9 +841,9 @@ var cavenonfinal = [
   </div>`,
 
 ]
-var cave = cavenonfinal
+let cave = cavenonfinal
 
-var watchlist = [
+let watchlist = [
   addLink(`https://www.pornhub.com/view_video.php?viewkey=67c183af9cb4a`) +
   addLink(`https://www.pornhub.com/view_video.php?viewkey=68c1a6eeeb326`) +
   addLink(`https://www.pornhub.com/view_video.php?viewkey=ph62583973c4816`) +
@@ -894,7 +894,7 @@ var watchlist = [
   ``
 ]
 
-var other = [
+let other = [
   `
   <video controls src="./01chairat/834fe0124ce411e49dc3fbefb9523cf7.mp4">no porn for you :(</video>\
   <video controls src="./new-folder/dbd4a76c653ce4fbc9b2669afa6c083a.mp4">no porn for you :(</video>\
@@ -934,20 +934,20 @@ var other = [
   <a href="new-folder/3dc249bbdef915da969508d8f7f3a49a.gif"><img src="new-folder/3dc249bbdef915da969508d8f7f3a49a.gif"></a>`
 ]
 
-var bees = [
+let bees = [
   `
   <video controls src="/r34/zonkpunch/dee437966e9c80f167b2a03968b0e6e2.mp4"></video>
   <video controls title="it's hip to fuck bees" src="./new-folder/aca7adc5ceab98de67d3da721e9a5e01.mp4">no porn for you :(</video>
   `
 ]
 
-// var harder_stuff = [
+// let harder_stuff = [
 //   `<video controls src="/r34/irl/4gV-RaIL-cropped.mp4">no porn for you :(</video>
 //   `,
 //   addLink('/r34/xxx/ceiling-and-treatment.html', 'comic')
 // ]
 
-var ai = [
+let ai = [
   `ai stuff<br>
   (theres a lot)<br>
   (like, 'maybe 200 images' a lot)`,
@@ -1171,7 +1171,7 @@ var ai = [
   ``,
 ]
 
-var bonkge = [
+let bonkge = [
   linkVideo(`/r34/bonkge/large/Bonk 1.mp4`, true) +
   linkVideo(`/r34/bonkge/large/Bonk 1 ALT.mp4`, true) +
   linkVideo(`/r34/bonkge/large/ASH-Wmp4.mp4`, true) +
@@ -1209,7 +1209,7 @@ var bonkge = [
   linkVideo(`/r34/bonkge/large/R-D.mp4`) +
   linkVideo(`/r34/bonkge/large/Momiji.mp4`),
 ]
-var bonkgeLarge = [
+let bonkgeLarge = [
   linkVideo(`/r34/bonkge/large/Elden Lord (Marika and wolf).mp4`) +
   linkVideo(`/r34/bonkge/Bonk 1 ALT.mp4`, true) +
   linkVideo(`/r34/bonkge/ASH-Wmp4.mp4`, true) +
@@ -1248,7 +1248,7 @@ var bonkgeLarge = [
   linkVideo(`/r34/bonkge/Momiji.mp4`),
 ]
 
-var pokemon = [
+let pokemon = [
   `
   <!-- <video class="video" controls autoplay loop><source src="./pokemon/c84aafca3957663a70b940af0f8cf3c1.mp4">no porn for you :(</video> -->
   <video class="video" controls loop src="./pokemon/c84aafca3957663a70b940af0f8cf3c1.mp4">no porn for you :(</video>
@@ -1285,7 +1285,7 @@ var pokemon = [
   `
 ]
 
-var ao3 = [
+let ao3 = [
   `<div class="background">
   <a href="/books/Trigger_Discipline.html">Trigger Discipline</a><br>
   <a href="/books/Hung_Down_With_The.html">Hung Down With the Freaks and the Ghouls</a><br>
@@ -1294,7 +1294,7 @@ var ao3 = [
   </div>`
 ]
 
-var hardDegen = [
+let hardDegen = [
   `<h2>4:3</h2>
   <video preload="metadata" controls loop src="/r34/mario/e016fc84054326847de59d92cbe726c4.mp4">no porn for you :(</video>
   <video preload="metadata" controls loop src="/r34/hard-degen/04eace63fa5231cfa7359947b6eac6f0.mp4">no porn for you :(</video>
@@ -1444,7 +1444,7 @@ let puppysnax = [
   ``
 ]
 
-var dragon = [
+let dragon = [
   '<video preload="auto" controls src="dragon-maid/05a4a9f6e02acf99e1300d7a9a9562dc.mp4">no porn for you :(</video>',
 
   '<a href="dragon-maid/84f6e7548094d548c224a5e114a39a81-1.webp"><img src="dragon-maid/84f6e7548094d548c224a5e114a39a81-1.webp"></a>\
@@ -1560,7 +1560,7 @@ let zko = [
   `
 ]
 
-var gacha_hentai = [
+let gacha_hentai = [
   paragraph('blue archive') +
   linkedImage('/r34/blue-archive/28ef243b8fc2b268ae4ce33f3117cb9c0426a06a.webp') +
   linkedImage('/r34/blue-archive/e0d24fc9f6e55026f3cb8af25cd3e8be.webp') +
@@ -1668,6 +1668,28 @@ let ddlc = [
   linkedImage('/r34/ddlc/dbag.bsky.social-3muxcawokjk2l.webp') +
   linkedImage('/r34/ddlc/dbag.bsky.social-3mv6itl4b6k2l.webp') +
   linkedImage('/r34/ddlc/dbag.bsky.social-3mvgbdoo4i22l.webp') +
+  paragraph("doki doki skinny dipping club (color!)") +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqitjujc2k-1.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqitjujc2k-10.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqitjujc2k-2.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqitjujc2k-3.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqitjujc2k-4.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqitjujc2k-5.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqitjujc2k-6.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqitjujc2k-7.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqitjujc2k-8.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqitjujc2k-9.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjccw7k2k-1.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjccw7k2k-10.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjccw7k2k-2.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjccw7k2k-3.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjccw7k2k-4.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjccw7k2k-5.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjccw7k2k-6.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjccw7k2k-7.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjccw7k2k-8.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjccw7k2k-9.webp') +
+  linkedImage('/r34/ddlc/dbag.bsky.social-3n2oqjmsw622k.webp') +
   paragraph('nat and yuri <3') +
   linkedImage('/r34/ddlc/dbag.bsky.social-3ls2shq6g7s2p-1.webp') +
   linkedImage('/r34/ddlc/dbag.bsky.social-3ls2shq6g7s2p-2.webp') +

@@ -1,7 +1,8 @@
 var br = '<br>'
 let autogen_pages = [
   header1('Autogen') +
-  '<span class="blue" onclick=\'addSidebar(pornSidebar)\' style="text-decoration: underline #0ff; cursor: pointer;"><span>Back</span></span>' + br + br +  addLink('/r34/autogen/01chairat.html', '01chairat') +
+  '<span class="blue" onclick=\'addSidebar(pornSidebar)\' style="text-decoration: underline #0ff; cursor: pointer;"><span>Back</span></span>' + br + br +
+  addLink('/r34/autogen/01chairat.html', '01chairat') +
   addLink('/r34/autogen/argonchann.html', 'argonchann') +
   addLink('/r34/autogen/audio.html', 'audio') +
   addLink('/r34/autogen/beat-banger.html', 'beat-banger') +
