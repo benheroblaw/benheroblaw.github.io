@@ -370,6 +370,22 @@ let autogen_dragon_maid = [
   linkedImage('/r34/dragon-maid/84f6e7548094d548c224a5e114a39a81.webp') +
   "",
 
+  header2("GIFs") +
+  pausingGif('/r34/dragon-maid/gifs/first_image/07391e747068a2fa6a5cf9164705d0bb.webp', '/r34/dragon-maid/gifs/07391e747068a2fa6a5cf9164705d0bb.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/1e139fa51ecaa43c762fc8adf69056e1.webp', '/r34/dragon-maid/gifs/1e139fa51ecaa43c762fc8adf69056e1.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/1e46b42db4bf582312b1ce7d82ec980f.webp', '/r34/dragon-maid/gifs/1e46b42db4bf582312b1ce7d82ec980f.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/2de36cb940701f1986a5d56aaa9bc31b.webp', '/r34/dragon-maid/gifs/2de36cb940701f1986a5d56aaa9bc31b.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/4972442b4cdfe096c84f33d7583b950f.webp', '/r34/dragon-maid/gifs/4972442b4cdfe096c84f33d7583b950f.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/770085e6ffff8b49f481e78d2648f4ec.webp', '/r34/dragon-maid/gifs/770085e6ffff8b49f481e78d2648f4ec.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/834c68a2e42df6bc0bc33df4d0a15e74.webp', '/r34/dragon-maid/gifs/834c68a2e42df6bc0bc33df4d0a15e74.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/84edd92a131cd88417f5fef4d02839ab.webp', '/r34/dragon-maid/gifs/84edd92a131cd88417f5fef4d02839ab.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/8fc4a7eb4dee50c2e53faa2b2e258536.webp', '/r34/dragon-maid/gifs/8fc4a7eb4dee50c2e53faa2b2e258536.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/90ce3b4bb4920aee9c47fb241126c208.webp', '/r34/dragon-maid/gifs/90ce3b4bb4920aee9c47fb241126c208.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/aa267697777e4864867ae69f6bc0afb5.webp', '/r34/dragon-maid/gifs/aa267697777e4864867ae69f6bc0afb5.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/b391b982ea2f26e4b5cbc31e209ada12.webp', '/r34/dragon-maid/gifs/b391b982ea2f26e4b5cbc31e209ada12.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/bd1a16beaef279b77e16c00b467d2d4d.webp', '/r34/dragon-maid/gifs/bd1a16beaef279b77e16c00b467d2d4d.gif') +
+  "",
+
   header2("Videos") +
   linkedVideo('/r34/dragon-maid/05a4a9f6e02acf99e1300d7a9a9562dc.mp4') +
   "",

@@ -1234,6 +1234,19 @@ let all = [
   pausingGif('/r34/cavestory/gifs/first_image/0e19979f5749ba40a931b532c92a045d.webp', '/r34/cavestory/gifs/0e19979f5749ba40a931b532c92a045d.gif') +
   pausingGif('/r34/cavestory/gifs/first_image/6b1d55edf3bcfe139fb548fb54bc4ed7.webp', '/r34/cavestory/gifs/6b1d55edf3bcfe139fb548fb54bc4ed7.gif') +
   pausingGif('/r34/cavestory/gifs/first_image/a57dab030088ca28d0760a0598a364b5.webp', '/r34/cavestory/gifs/a57dab030088ca28d0760a0598a364b5.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/90ce3b4bb4920aee9c47fb241126c208.webp', '/r34/dragon-maid/gifs/90ce3b4bb4920aee9c47fb241126c208.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/b391b982ea2f26e4b5cbc31e209ada12.webp', '/r34/dragon-maid/gifs/b391b982ea2f26e4b5cbc31e209ada12.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/2de36cb940701f1986a5d56aaa9bc31b.webp', '/r34/dragon-maid/gifs/2de36cb940701f1986a5d56aaa9bc31b.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/1e46b42db4bf582312b1ce7d82ec980f.webp', '/r34/dragon-maid/gifs/1e46b42db4bf582312b1ce7d82ec980f.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/07391e747068a2fa6a5cf9164705d0bb.webp', '/r34/dragon-maid/gifs/07391e747068a2fa6a5cf9164705d0bb.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/8fc4a7eb4dee50c2e53faa2b2e258536.webp', '/r34/dragon-maid/gifs/8fc4a7eb4dee50c2e53faa2b2e258536.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/4972442b4cdfe096c84f33d7583b950f.webp', '/r34/dragon-maid/gifs/4972442b4cdfe096c84f33d7583b950f.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/bd1a16beaef279b77e16c00b467d2d4d.webp', '/r34/dragon-maid/gifs/bd1a16beaef279b77e16c00b467d2d4d.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/834c68a2e42df6bc0bc33df4d0a15e74.webp', '/r34/dragon-maid/gifs/834c68a2e42df6bc0bc33df4d0a15e74.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/770085e6ffff8b49f481e78d2648f4ec.webp', '/r34/dragon-maid/gifs/770085e6ffff8b49f481e78d2648f4ec.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/aa267697777e4864867ae69f6bc0afb5.webp', '/r34/dragon-maid/gifs/aa267697777e4864867ae69f6bc0afb5.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/1e139fa51ecaa43c762fc8adf69056e1.webp', '/r34/dragon-maid/gifs/1e139fa51ecaa43c762fc8adf69056e1.gif') +
+  pausingGif('/r34/dragon-maid/gifs/first_image/84edd92a131cd88417f5fef4d02839ab.webp', '/r34/dragon-maid/gifs/84edd92a131cd88417f5fef4d02839ab.gif') +
   pausingGif('/r34/guilty-gear/gifs/first_image/6a6fb31a5a8e220d28d8dd2a0e7262cd.webp', '/r34/guilty-gear/gifs/6a6fb31a5a8e220d28d8dd2a0e7262cd.gif') +
   pausingGif('/r34/hard-degen/gifs/first_image/dmaidilu.webp', '/r34/hard-degen/gifs/dmaidilu.gif') +
   pausingGif('/r34/hard-degen/gifs/first_image/35.webp', '/r34/hard-degen/gifs/35.gif') +
