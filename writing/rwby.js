@@ -230,9 +230,11 @@ let rwby_DRAFT = [
 
       Another smile spreads across my face, and she makes her first real effort to break my hold. <span class="weiss">“Stop playing around!”</span> she growls, yanking her arm away from me and going for a wild slash.
 
-      <span class="ruby-speaking">“But that's the best part!”</span> I drawl high, <i>clanking</i> Crescent Rose's handle against her blade, dragging her along with me as I spin and spin, <span class="ruby-speaking">“What is battle if not a play?!”</span>
+      <span class="ruby-speaking">“But that's the best part!”</span> I drawl high, <i>clanking</i> Crescent Rose's handle against her blade, dragging her along with me as I spin and spin, <span class="ruby-speaking">“<i>What is battle if not a play</i>?!”</span>
 
       <span class="weiss">“What the hell are you talking about?!”</span> She withdraws from me, stepping back to walk around me as I mirror her, taking her time to decipher me.
+
+      Something like a lighter's <i>click</i> sounds in my head.
 
       Many have tried, my dear! Many have failed, nobody yet has looked into the depths of my heart and truly understood! I am a monster, my friend! Inhuman!
 
@@ -299,9 +301,9 @@ let rwby_DRAFT = [
 
       And only one thing occurs to me: <i>Does it matter if I'm crazy?</i>
 
-      Battle makes me come alive, stokes the hidden embers in my heart and gives the resulting flame a use. In combat, I can reveal everything buried, I can act as though I'm playing my favorite game of life and death. And my lack of fear makes me a demon, a devil, something other than human. I know what a human is supposed to be, how they act, and that how I am is something else.
+      Battle makes me come <i>alive</i>, stokes the hidden embers in my heart and gives the resulting flame a use. In combat, I can reveal everything buried, I can act as though I'm playing my favorite game of life and death. And my lack of fear makes me a demon, a devil, something other than human. I know what a human is supposed to be, how they act, and that how I am is something else.
 
-      Battle requires no boxes to fit yourself into, no need to match requirements or be labelled as something unpleasant. You are judged on your movement, your ability to block and counter, your reaction to an attack. Battle is freeing, in a way nothing else has been. I am neither boy nor girl, I am a demon, I am the devil. I am not bound by the chains of humanity, manners, and presentation.
+      Battle requires no boxes to fit yourself into, no need to match requirements or be labelled as something unpleasant. You are judged on your movement, your ability to block and counter, your reaction to an attack. Battle is freeing, in a way nothing else has been. I am neither boy nor girl, I am a demon, I am the devil. I am not bound by the chains of humanity, manners, or presentation.
 
       The art of battle allows one to be inhuman, to show oneself fully. I am but a simple opponent, albeit a strange one who takes joy in fighting.
 
@@ -309,13 +311,31 @@ let rwby_DRAFT = [
 
       So I twirl around her, weave around her sword as if I am dancing. I taunt her, poke her with just how much I refuse to care about winning. And it pisses her off like I've stabbed her dog.
 
-      I must tend her flame, add kindling of words and light it with my revelry. She burns, angry, enraged, and this is what I live for.
+      I must tend her flame, add kindling of words and light it with my revelry. She burns, angry, enraged, and <i>this is what I live for</i>.
 
       I twist around a stab, take her shoulders, spin her like a top. She lashes back, another flurry of precise attacks that I'm impressed she can manage through all the red I've cast across her vision.
 
       A laugh crawls out of my chest, a hysterical hyena's sound as I slip just out of the way of a slash, avoid a stab by the thickness of my shirt, grab her wrist, drag her as a participant in my ecstasy. She rips her arm away.
 
-      <span class="ruby-speaking">“What, is someone <i>mad?</i>”</span></span>`
+      <span class="ruby-speaking">“What, is someone <i>mad?</i>”</span>
+
+      The flame in her eyes burns brighter than ever, rage boiling to a peak—
+
+      <span class="yang">“Hey, guys-”</span> Yang shouts; I tilt my attention her way.
+
+      <span class="yang">“Guys!”</span> She makes the terrible decision to jump between us, forcing all of my focus into not cutting down my sister like a field of wheat. <span class="yang">“We're out of time, class starts in five minutes!”</span>
+
+      Ice washes through my veins, dousing the inferno as if it's a tiny spark. My body is still thrumming with battle, begging me for more, to keep fighting until I drop into a disgraceful pile. The high is still flaring bright, helping me narrow my vision into a single thought:
+
+      <b><i>God dammit</i></b>.
+
+      We had just gotten started! Weiss had just sparked her own fire, and her flame needs tending! How is it going to grow if we can't feed it?! Without fuel, she'll forget! The forge of battle will cool, and she'll put those ice-cold walls back into place. Her heart will be even harder to get to.
+
+      And she seemed so interesting, too. Rage drives her, even stronger than her obvious desire to win, and I want to know why. What kindling made that mess? How much fuel was tossed on without care?
+
+      What is she trying to prove? Who is she trying to prove something to?
+
+      My eyes meet hers, the intensity of my thoughts pressing all over my mind. A spark of defiance sparkles as she flicks her gaze away.</span>`
     )
   )
 
