@@ -1355,7 +1355,7 @@ document.addEventListener("DOMContentLoaded", function() {
     document.body.innerHTML += '<div id="sidebar"></div>'
     document.body.className = 'centerList'
     promiseLoadScript('/r34/porn.js').then(addSidebar(pornSidebar))
-    promiseLoadScript('/r34/autogen.js')
+    loadScript('/r34/autogen.js')
   }
   if (window.location.pathname.indexOf('/r34/puppysnackz') > -1) {
     document.body.innerHTML+=
