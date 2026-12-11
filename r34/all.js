@@ -471,6 +471,7 @@ let all = [
   linkedImage('/r34/hololive/9d8ef6def7c5ef30ab0b20d741b95907.webp') +
   linkedImage('/r34/hololive/9e6970daa4306b53d9be27e81c353b7c.webp') +
   linkedImage('/r34/hololive/9e7f99b48826f9d97d7b800585e45f9b.webp') +
+  linkedImage('/r34/hololive/__ouro_kronii_hololive_and_1_more_drawn_by_chamchami__d2e2d7322a580d4ff330637dc6654aaf.webp') +
   linkedImage('/r34/hololive/__ouro_kronii_mori_calliope_and_gigi_murin_hololive_and_1_more_drawn_by_kududama__d81942e7543a20c20e4bc9521ed97b46.webp') +
   linkedImage('/r34/hololive/a567c10f64a36a5647fc386ed1a777f1.webp') +
   linkedImage('/r34/hololive/a893dd8abc77662aec9a5e778a0641b4.webp') +

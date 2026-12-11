@@ -303,7 +303,7 @@ let rwby_DRAFT = [
 
       Battle makes me come <i>alive</i>, stokes the hidden embers in my heart and gives the resulting flame a use. In combat, I can reveal everything buried, I can act as though I'm playing my favorite game of life and death. And my lack of fear makes me a demon, a devil, something other than human. I know what a human is supposed to be, how they act, and that how I am is something else.
 
-      Battle requires no boxes to fit yourself into, no need to match requirements or be labelled as something unpleasant. You are judged on your movement, your ability to block and counter, your reaction to an attack. Battle is freeing, in a way nothing else has been. I am neither boy nor girl, I am a demon, I am the devil. I am not bound by the chains of humanity, manners, or presentation.
+      Battle requires no boxes to fit yourself into, no need to match requirements or be labelled as something unpleasant. You are judged on your movement, your ability to block and counter, your reaction to an attack. Battle is <i>freeing</i>, in a way nothing else has been. I am neither boy nor girl, I am a demon, I am the devil. I am not bound by the chains of humanity, manners, or presentation.
 
       The art of battle allows one to be inhuman, to show oneself fully. I am but a simple opponent, albeit a strange one who takes joy in fighting.
 
@@ -331,11 +331,40 @@ let rwby_DRAFT = [
 
       We had just gotten started! Weiss had just sparked her own fire, and her flame needs tending! How is it going to grow if we can't feed it?! Without fuel, she'll forget! The forge of battle will cool, and she'll put those ice-cold walls back into place. Her heart will be even harder to get to.
 
-      And she seemed so interesting, too. Rage drives her, even stronger than her obvious desire to win, and I want to know why. What kindling made that mess? How much fuel was tossed on without care?
+      And she seemed so <i>interesting</i>, too. Rage drives her, even stronger than her obvious desire to win, and I want to know why. What kindling made that mess? How much fuel was tossed on without care?
 
       What is she trying to prove? Who is she trying to prove something to?
 
       My eyes meet hers, the intensity of my thoughts pressing all over my mind. A spark of defiance sparkles as she flicks her gaze away.</span>`
+    )
+  ),
+
+  chapter("3", "<span class=\"ruby\">Ruby</span>",
+    paragraph(
+      `<span class="ruby">We sprint to our building, the thrill melting out of my body and making control of my extremities feel like cold puppet strings rather than warm sinew. If we had been able to finish that fight, I would be floating along, light as a feather with my head in the sky rather than dragging my limbs across the ground.
+
+      Instead?
+
+      The heat of battle burns out, running my blood cold. The potential release I chase, the need to be truly seen through combat slips away and leaves my heart empty.
+
+      I sit numbly in the classroom, listening to an older man some would call "professor" yap his head off about how great he was twenty-odd years ago. Eventually someone steers him back on-topic, and he gets on with the lesson: <b>Anatomy of Grimm</b>. The monsters I came to this school to fight, soulless beings that prey on human hatred.
+
+      Our teacher yammers about that for a while, not touching on anything I didn't know. With time, he reveals something fun: a caged Grimm, for one of us to fight and defeat.
+
+      Weiss is the first and most capable volunteer. After a few seconds of nobody else raising any hands, she strides down to the center of the classroom, drawing her needle of a sword.
+
+      The Grimm is released, a small dog- or wolf-shaped one. It circles around Weiss, and she circles right back.
+
+      Once it gets around to attacking, she moves in counterattack, letting it attempt a strike and parrying, riposting a stab into its chest. She avoids its vital organs, though.
+
+      Something somewhere in my wanting-to-be-empty brain analyses her as she fights, now that I have room to breathe. She uses sets of patterns, making a line of moves that always follow each other. Each maneuver is cold, practiced to perfection, and possibly running on autopilot. If I move fast enough, I could goad her into an attack and counter the move I know is coming next, and she should continue the pattern and give me an opening.
+
+      Weiss fights with patterns, memorized moves and the flow between them. I memorize the weight and feel of my weapon, trying to learn the tool rather than its usage.
+
+      She doesn't struggle with this Grimm, not like anyone here would. It's weak, inexperienced, facing fighters that have trained to combat its kind specifically for most of their lives.
+
+      Weiss walks back to her seat, the teacher spews more information that I already knew, and we move on to the next class.
+      </span>`
     )
   )
 
@@ -508,4 +537,5 @@ let rwby = [
   rwby_DRAFT[6],
   rwby_DRAFT[7],
   rwby_DRAFT[10],
+  rwby_DRAFT[11],
 ]
