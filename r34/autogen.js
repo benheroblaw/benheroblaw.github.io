@@ -36,6 +36,7 @@ let autogen_pages = [
   addLink('/r34/autogen/raincoatpyro.html', 'raincoatpyro') +
   addLink('/r34/autogen/roblox.html', 'roblox') +
   addLink('/r34/autogen/rouge.html', 'rouge') +
+  addLink('/r34/autogen/ruri-rocks.html', 'ruri-rocks') +
   addLink('/r34/autogen/sailor-moon.html', 'sailor-moon') +
   addLink('/r34/autogen/sep.html', 'sep') +
   addLink('/r34/autogen/shantae.html', 'shantae') +
@@ -845,6 +846,10 @@ let autogen_irl = [
   linkedImage('/r34/irl/e2a1532d8d4e17375731_small.webp') +
   "",
 
+  header2("GIFs") +
+  pausingGif('/r34/irl/gifs/first_image/73833892cd2d7cae08779dc27dc67ccb.webp', '/r34/irl/gifs/73833892cd2d7cae08779dc27dc67ccb.gif') +
+  "",
+
   header2("Video 1") +
   linkedVideo('/r34/irl/8229c832cddcd9c892e40eb2e04fa690.mp4') +
   linkedVideo('/r34/irl/alizevert.bsky.social-3mosy7x6kzk2x.mp4') +
@@ -1391,6 +1396,23 @@ let autogen_rouge = [
 
 ]
 
+let autogen_ruri_rocks = [
+  header2("Images") +
+  linkedImage('/r34/ruri-rocks/02b765ef25f35a308a96f596b1c7c46b683c1eeb.webp') +
+  linkedImage('/r34/ruri-rocks/0e5d387b85c3d972f6cc2288d49db8e021ec9f57.webp') +
+  linkedImage('/r34/ruri-rocks/25e2665517b5548cf27f509409956accb07f5638.webp') +
+  linkedImage('/r34/ruri-rocks/2e1301a82a73a2a4dcbeb8cee082dc3f.webp') +
+  linkedImage('/r34/ruri-rocks/56b53ebe4ca954624b83d875fed575da.webp') +
+  linkedImage('/r34/ruri-rocks/5fe05c9dd66927ab261d07fc53e07ff9.webp') +
+  linkedImage('/r34/ruri-rocks/6085aa1d347df280f8cdb39dafa9149861c16081.webp') +
+  linkedImage('/r34/ruri-rocks/7c146388d5d1989b8dd9c8615274bb38.webp') +
+  linkedImage('/r34/ruri-rocks/c63f1cbe750be342d5d65be2c088ed06.webp') +
+  linkedImage('/r34/ruri-rocks/ce28a71b950d4fff8a2fdb8400e477b9.webp') +
+  linkedImage('/r34/ruri-rocks/d892d69341fda53ebb7d74d4bd9d9daa.webp') +
+  "",
+
+]
+
 let autogen_sailor_moon = [
   header2("Images") +
   linkedImage('/r34/sailor-moon/263e23bfe2a81169b5f46abc7e185833.webp') +
@@ -1629,6 +1651,9 @@ let autogen_umamusume = [
   linkedImage('/r34/umamusume/4d9f1565aee80390d9c326788aaf3d56.webp') +
   linkedImage('/r34/umamusume/5b31509b3ac60195efc39d5aaee849ff.webp') +
   linkedImage('/r34/umamusume/704271fa9ca45b6ddca5f4aad2493b30.webp') +
+  linkedImage('/r34/umamusume/7419906.webp') +
+  linkedImage('/r34/umamusume/7419907.webp') +
+  linkedImage('/r34/umamusume/7444368.webp') +
   linkedImage('/r34/umamusume/8f1606c4a36b30c5e8c588f4cc185916.webp') +
   linkedImage('/r34/umamusume/9176252782123d70ae350733b506ce13.webp') +
   linkedImage('/r34/umamusume/993099082e21ed3030fdebacb6c049570fa0fdd0.webp') +
@@ -1642,6 +1667,12 @@ let autogen_umamusume = [
   linkedImage('/r34/umamusume/daa996fa51fd7aa5e60a1560c2d66264.webp') +
   linkedImage('/r34/umamusume/dd203c7c34ea27746ad428da573ebb31.webp') +
   linkedImage('/r34/umamusume/df0a28f79db84e9a6cb86a8cf3ff33b8.webp') +
+  "",
+
+  header2("GIFs") +
+  pausingGif('/r34/umamusume/gifs/first_image/7530503 - animated Darzhii Uma_Musume_Pretty_Derby Vodka.webp', '/r34/umamusume/gifs/7530503 - animated Darzhii Uma_Musume_Pretty_Derby Vodka.gif') +
+  pausingGif('/r34/umamusume/gifs/first_image/7530823 - Agnes_Tachyon animated Darzhii Uma_Musume_Pretty_Derby.webp', '/r34/umamusume/gifs/7530823 - Agnes_Tachyon animated Darzhii Uma_Musume_Pretty_Derby.gif') +
+  pausingGif('/r34/umamusume/gifs/first_image/7530824 - Agnes_Tachyon animated Darzhii Uma_Musume_Pretty_Derby.webp', '/r34/umamusume/gifs/7530824 - Agnes_Tachyon animated Darzhii Uma_Musume_Pretty_Derby.gif') +
   "",
 
   header2("Videos") +
@@ -1659,6 +1690,8 @@ let autogen_unsorted = [
   linkedImage('/r34/unsorted/3a2851ee045a71d0a381cd07318bd60c.webp') +
   linkedImage('/r34/unsorted/3b1adab1195698fbff6ff07fa7417c80.webp') +
   linkedImage('/r34/unsorted/59ac53f2703cba76a8efec2695e5b0f0.webp') +
+  linkedImage('/r34/unsorted/oriori937182.bsky.social-3n4hr2ckj2s2h.webp') +
+  linkedImage('/r34/unsorted/vonepitaph.bsky.social-3n4i5bf6tfc2q.webp') +
   linkedImage('/r34/unsorted/why_mr_newgrounds.webp') +
   "",
 
@@ -1722,6 +1755,12 @@ let autogen_vocaloid = [
   linkedImage('/r34/vocaloid/68b3e199ed4c4d3572a58a5b3f234479.webp') +
   linkedImage('/r34/vocaloid/6a1fc3b7a87dd22bd1d61e30ba968765.webp') +
   linkedImage('/r34/vocaloid/72f97290dc4b70afc23674b3aa9bbcd0e6b7779e.webp') +
+  linkedImage('/r34/vocaloid/7419908.webp') +
+  linkedImage('/r34/vocaloid/7419909.webp') +
+  linkedImage('/r34/vocaloid/7419912.webp') +
+  linkedImage('/r34/vocaloid/7426059.webp') +
+  linkedImage('/r34/vocaloid/7430426.webp') +
+  linkedImage('/r34/vocaloid/7435190.webp') +
   linkedImage('/r34/vocaloid/751a8e3870401415e019af595f9cbcccb1ba121b.webp') +
   linkedImage('/r34/vocaloid/7cca25e099035f1167b751f1ced16840.webp') +
   linkedImage('/r34/vocaloid/8694a05f839325fafe03ed24a53befe3.webp') +

@@ -871,6 +871,17 @@ let all = [
   linkedImage('/r34/raikissu/raikissu.bsky.social-3mwrddbicx22w.webp') +
   linkedImage('/r34/rouge/298f9f2bb5f4881941a5d4a038236933e7cae526.webp') +
   linkedImage('/r34/rouge/ce35198226ec459f312a311c3c99abf00134b84e.webp') +
+  linkedImage('/r34/ruri-rocks/02b765ef25f35a308a96f596b1c7c46b683c1eeb.webp') +
+  linkedImage('/r34/ruri-rocks/0e5d387b85c3d972f6cc2288d49db8e021ec9f57.webp') +
+  linkedImage('/r34/ruri-rocks/25e2665517b5548cf27f509409956accb07f5638.webp') +
+  linkedImage('/r34/ruri-rocks/2e1301a82a73a2a4dcbeb8cee082dc3f.webp') +
+  linkedImage('/r34/ruri-rocks/56b53ebe4ca954624b83d875fed575da.webp') +
+  linkedImage('/r34/ruri-rocks/5fe05c9dd66927ab261d07fc53e07ff9.webp') +
+  linkedImage('/r34/ruri-rocks/6085aa1d347df280f8cdb39dafa9149861c16081.webp') +
+  linkedImage('/r34/ruri-rocks/7c146388d5d1989b8dd9c8615274bb38.webp') +
+  linkedImage('/r34/ruri-rocks/c63f1cbe750be342d5d65be2c088ed06.webp') +
+  linkedImage('/r34/ruri-rocks/ce28a71b950d4fff8a2fdb8400e477b9.webp') +
+  linkedImage('/r34/ruri-rocks/d892d69341fda53ebb7d74d4bd9d9daa.webp') +
   linkedImage('/r34/sailor-moon/263e23bfe2a81169b5f46abc7e185833.webp') +
   linkedImage('/r34/sailor-moon/2d953a824607de2b228eb5548893e394203f9367.webp') +
   linkedImage('/r34/sailor-moon/5f0ab857594f368f1dd81862b00c87de.webp') +
@@ -1022,6 +1033,9 @@ let all = [
   linkedImage('/r34/umamusume/4d9f1565aee80390d9c326788aaf3d56.webp') +
   linkedImage('/r34/umamusume/5b31509b3ac60195efc39d5aaee849ff.webp') +
   linkedImage('/r34/umamusume/704271fa9ca45b6ddca5f4aad2493b30.webp') +
+  linkedImage('/r34/umamusume/7419906.webp') +
+  linkedImage('/r34/umamusume/7419907.webp') +
+  linkedImage('/r34/umamusume/7444368.webp') +
   linkedImage('/r34/umamusume/8f1606c4a36b30c5e8c588f4cc185916.webp') +
   linkedImage('/r34/umamusume/9176252782123d70ae350733b506ce13.webp') +
   linkedImage('/r34/umamusume/993099082e21ed3030fdebacb6c049570fa0fdd0.webp') +
@@ -1041,6 +1055,8 @@ let all = [
   linkedImage('/r34/unsorted/3a2851ee045a71d0a381cd07318bd60c.webp') +
   linkedImage('/r34/unsorted/3b1adab1195698fbff6ff07fa7417c80.webp') +
   linkedImage('/r34/unsorted/59ac53f2703cba76a8efec2695e5b0f0.webp') +
+  linkedImage('/r34/unsorted/oriori937182.bsky.social-3n4hr2ckj2s2h.webp') +
+  linkedImage('/r34/unsorted/vonepitaph.bsky.social-3n4i5bf6tfc2q.webp') +
   linkedImage('/r34/unsorted/why_mr_newgrounds.webp') +
   linkedImage('/r34/vocaloid/039e83f7fbe3598a07f5b347fd866195.webp') +
   linkedImage('/r34/vocaloid/06a3a8cbefad71470120aa70acc86b90.webp') +
@@ -1092,6 +1108,12 @@ let all = [
   linkedImage('/r34/vocaloid/68b3e199ed4c4d3572a58a5b3f234479.webp') +
   linkedImage('/r34/vocaloid/6a1fc3b7a87dd22bd1d61e30ba968765.webp') +
   linkedImage('/r34/vocaloid/72f97290dc4b70afc23674b3aa9bbcd0e6b7779e.webp') +
+  linkedImage('/r34/vocaloid/7419908.webp') +
+  linkedImage('/r34/vocaloid/7419909.webp') +
+  linkedImage('/r34/vocaloid/7419912.webp') +
+  linkedImage('/r34/vocaloid/7426059.webp') +
+  linkedImage('/r34/vocaloid/7430426.webp') +
+  linkedImage('/r34/vocaloid/7435190.webp') +
   linkedImage('/r34/vocaloid/751a8e3870401415e019af595f9cbcccb1ba121b.webp') +
   linkedImage('/r34/vocaloid/7cca25e099035f1167b751f1ced16840.webp') +
   linkedImage('/r34/vocaloid/8694a05f839325fafe03ed24a53befe3.webp') +
@@ -1253,6 +1275,7 @@ let all = [
   pausingGif('/r34/hard-degen/gifs/first_image/35.webp', '/r34/hard-degen/gifs/35.gif') +
   pausingGif('/r34/hard-degen/gifs/first_image/mar5e84cf0.webp', '/r34/hard-degen/gifs/mar5e84cf0.gif') +
   pausingGif('/r34/hoyo/gifs/first_image/493f8191fd8cc3f52338ca143ee0c751.webp', '/r34/hoyo/gifs/493f8191fd8cc3f52338ca143ee0c751.gif') +
+  pausingGif('/r34/irl/gifs/first_image/73833892cd2d7cae08779dc27dc67ccb.webp', '/r34/irl/gifs/73833892cd2d7cae08779dc27dc67ccb.gif') +
   pausingGif('/r34/new-folder/gifs/first_image/3dc249bbdef915da969508d8f7f3a49a.webp', '/r34/new-folder/gifs/3dc249bbdef915da969508d8f7f3a49a.gif') +
   pausingGif('/r34/pokemon/gifs/first_image/fd9a037c3d4244de7aeabcbf53d710fb.webp', '/r34/pokemon/gifs/fd9a037c3d4244de7aeabcbf53d710fb.gif') +
   pausingGif('/r34/puppysnackz/gifs/first_image/puppysnackz.bsky.social-3mmucokixyc25.webp', '/r34/puppysnackz/gifs/puppysnackz.bsky.social-3mmucokixyc25.gif') +
@@ -1267,6 +1290,9 @@ let all = [
   pausingGif('/r34/shantae/gifs/first_image/12b1322af07c7152ce10e80f61229375.webp', '/r34/shantae/gifs/12b1322af07c7152ce10e80f61229375.gif') +
   pausingGif('/r34/terraria/gifs/first_image/Asslocking_2.webp', '/r34/terraria/gifs/Asslocking_2.gif') +
   pausingGif('/r34/terraria/gifs/first_image/Succubus_VoodooDoll.webp', '/r34/terraria/gifs/Succubus_VoodooDoll.gif') +
+  pausingGif('/r34/umamusume/gifs/first_image/7530503 - animated Darzhii Uma_Musume_Pretty_Derby Vodka.webp', '/r34/umamusume/gifs/7530503 - animated Darzhii Uma_Musume_Pretty_Derby Vodka.gif') +
+  pausingGif('/r34/umamusume/gifs/first_image/7530824 - Agnes_Tachyon animated Darzhii Uma_Musume_Pretty_Derby.webp', '/r34/umamusume/gifs/7530824 - Agnes_Tachyon animated Darzhii Uma_Musume_Pretty_Derby.gif') +
+  pausingGif('/r34/umamusume/gifs/first_image/7530823 - Agnes_Tachyon animated Darzhii Uma_Musume_Pretty_Derby.webp', '/r34/umamusume/gifs/7530823 - Agnes_Tachyon animated Darzhii Uma_Musume_Pretty_Derby.gif') +
   pausingGif('/r34/unsorted/gifs/first_image/2de750953793709559a85c43098b8104.webp', '/r34/unsorted/gifs/2de750953793709559a85c43098b8104.gif') +
   pausingGif('/r34/unsorted/gifs/first_image/ngbbs3b00af4539889.webp', '/r34/unsorted/gifs/ngbbs3b00af4539889.gif') +
   pausingGif('/r34/unsorted/gifs/first_image/86d2fdf63fc39c1d6741fbb2ab22608a335504db.webp', '/r34/unsorted/gifs/86d2fdf63fc39c1d6741fbb2ab22608a335504db.gif') +
