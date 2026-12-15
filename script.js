@@ -97,12 +97,18 @@ ${addLink('/r34/puppysnackz/ladylovense.html', 'Lady Lovense')}
 
 var hardSidebar = `
 <h1>comics</h1>
-${addlink('/r34/xxx/ceiling-and-treatment.html', 'comic')}
+${addlink('/r34/.xxx/ceiling-and-treatment.html', 'comic')}
 `
 
 var dokiSidebar = header1('Comics') +
 addLink('/r34/ddlc/doki-doki-skinny-dipping-club-color.html', 'Doki Doki Skinny Dipping Club (Colorized)') +
 addLink('/r34/ddlc/doki-doki-skinny-dipping-club.html', 'Doki Doki Skinny Dipping Club') +
+""
+
+let holoSidebar = header1("Image sets") +
+addLink("/r34/hololive/kronii_uma.html", "kronii uma") +
+addLink("/r34/hololive/kronii_uma_breeding_mount.html", "kronii uma breeding mount") +
+addLink("/r34/hololive/kronii_party.html", "kronii party") +
 ""
 
 var program = [
@@ -410,38 +416,38 @@ function displayStory(content = ['wtf'], pageSetup='', showChapters, volume=0.1,
       event.preventDefault()
       prevPage()
     }
-    if (event.key === 'Home') {
-      event.preventDefault()
-      if (index != 0) {
-        showSlide(0)
-        window.scrollTo(0,0)
-        gewi('prev').style.display = 'none'
-        gewi('prev1').style.display = 'none'
-        gewi('next').style.display = 'inline'
-        gewi('next1').style.display = 'inline'
-        index = 0
-        gewi('center').textContent = index
-        if (doCookies == true) {
-          setCookie(page + 'index', 0, doOutput)
-        }
-      }
-    }
-    if (event.key === 'End') {
-      event.preventDefault()
-      if (index != content.length -1) {
-        showSlide(content.length-1)
-        window.scrollTo(0, 0)
-        gewi('next').style.display = 'none'
-        gewi('next1').style.display = 'none'
-        gewi('prev').style.display = 'inline'
-        gewi('prev1').style.display = 'inline'
-        index = content.length -1
-        gewi('center').textContent = index
-        if (doCookies == true) {
-          setCookie(page + 'index', content.length-1, doOutput)
-        }
-      }
-    }
+    // if (event.key === 'Home') {
+    //   event.preventDefault()
+    //   if (index != 0) {
+    //     showSlide(0)
+    //     window.scrollTo(0,0)
+    //     gewi('prev').style.display = 'none'
+    //     gewi('prev1').style.display = 'none'
+    //     gewi('next').style.display = 'inline'
+    //     gewi('next1').style.display = 'inline'
+    //     index = 0
+    //     gewi('center').textContent = index
+    //     if (doCookies == true) {
+    //       setCookie(page + 'index', 0, doOutput)
+    //     }
+    //   }
+    // }
+    // if (event.key === 'End') {
+    //   event.preventDefault()
+    //   if (index != content.length -1) {
+    //     showSlide(content.length-1)
+    //     window.scrollTo(0, 0)
+    //     gewi('next').style.display = 'none'
+    //     gewi('next1').style.display = 'none'
+    //     gewi('prev').style.display = 'inline'
+    //     gewi('prev1').style.display = 'inline'
+    //     index = content.length -1
+    //     gewi('center').textContent = index
+    //     if (doCookies == true) {
+    //       setCookie(page + 'index', content.length-1, doOutput)
+    //     }
+      // }
+    // }
   }
   function char() {
     try {
@@ -628,18 +634,18 @@ function startViewer(basePath='', contents=[''], pageButtonTitles=false, imageca
     else if (event.key === 'ArrowRight') {
       nextPanel()
     }
-    else if (event.key === 'Home') {
-      // Home pressed
-      event.preventDefault()
-      viewerIndex = 1
-      prevPanel()
-    }
-    else if (event.key === 'End') {
-      // End pressed
-      event.preventDefault()
-      viewerIndex = contents.length -2
-      nextPanel()
-    }
+    // else if (event.key === 'Home') {
+    //   // Home pressed
+    //   event.preventDefault()
+    //   viewerIndex = 1
+    //   prevPanel()
+    // }
+    // else if (event.key === 'End') {
+    //   // End pressed
+    //   event.preventDefault()
+    //   viewerIndex = contents.length -2
+    //   nextPanel()
+    // }
     else if (event.key === 'ArrowUp') {
       if (viewerIndex === contents.length-1) {}
       for (let index = 0; index < 5; index++) {
@@ -1398,7 +1404,7 @@ document.addEventListener("DOMContentLoaded", function() {
     promiseLoadScript('/r34/porn.js').then(addSidebar(pornSidebar, aiSidebar))
   }
 
-  if (window.location.pathname.indexOf('/r34/xxx/') > -1 || window.location.href.includes('xxx')) {
+  if (window.location.pathname.indexOf('/r34/.xxx/') > -1 || window.location.href.includes('.xxx')) {
     // console.log('no fun background for you :(');
     // qSel('body').style.background = 'black'
     promiseLoadScript('/r34/porn.js').then(addSidebar(pornSidebar, hardSidebar))
@@ -1419,6 +1425,15 @@ document.addEventListener("DOMContentLoaded", function() {
   // if (window.location.pathname.indexOf('/r34/.autogen/') > -1) {
   //   promiseLoadScript('/r34/autogen.js').then(addSidebar(autogen_pages))
   // }
+
+  if (window.location.pathname.indexOf('/r34/hololive') > -1) {
+    addElement("div", "sidebar2")
+    addSidebar(pornSidebar, holoSidebar)
+  }
+  else if (window.location.pathname.indexOf('/r34/.autogen/hololive') > -1) {
+    addElement("div", "sidebar2")
+    addSidebar(pornSidebar, holoSidebar)
+  }
 
   if (window.location.pathname.indexOf('/writing/') > -1) {
     tesLog('loading text.js');

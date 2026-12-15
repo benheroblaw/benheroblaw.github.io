@@ -242,10 +242,10 @@ font-size: 2rem;
 }
 
 #image {
-  margin-top: 0rem;
+  margin-top: 0.5rem;
   margin-bottom: 0.5rem;
   height: 80vh;
-  border: none;
+  border: 2px solid #fff;
   cursor: url(/cursors/dot-transparent.cur),pointer;
   margin-bottom: 0.5rem;
   background-image: url(&quot;/loading-big.gif&quot;);
@@ -256,12 +256,13 @@ font-size: 2rem;
   user-select: none;
 }
 #image:hover {
-  height: calc(100vh - 4px);
-  border: #aaa solid 2px;
+  height: calc(100vh - 3rem - 5px);
+  border: #aaa solid 5px;
+  border-radius: 0.5rem;
   /* cursor: crosshair;
   */
 }
-#image.center:hover + .nav {
+/* #image.center:hover + .nav {
   position: absolute;
   top: 0px;
   left: 0px;
@@ -269,7 +270,7 @@ font-size: 2rem;
   margin-left: 1.75rem;
   margin-top: 0.5rem;
   width: auto;
-}
+} */
 .imgcache {
   position: fixed;
   top: 99.999vh;

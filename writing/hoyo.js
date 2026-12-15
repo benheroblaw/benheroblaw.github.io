@@ -31,6 +31,13 @@ hsr_draft = [
     paragraph(``)
   ),
 
+  chapter('', 'cyberpunk star rail headcanons',
+    paragraph(
+      `Punklorde produces the best cyberware in the galaxy;
+      obsolete Punklordian chrome is `
+    )
+  ),
+
   chapter('', 'orgy at the astral express', paragraph(
     `<i>Stelle drags Lumine and Belle away from their extremely interesting tour of the Astral Express, along with March and Wolfie.</i>
 

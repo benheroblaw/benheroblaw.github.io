@@ -944,7 +944,7 @@ let bees = [
 // let harder_stuff = [
 //   `<video controls src="/r34/irl/4gV-RaIL-cropped.mp4">no porn for you :(</video>
 //   `,
-//   addLink('/r34/xxx/ceiling-and-treatment.html', 'comic')
+//   addLink('/r34/.xxx/ceiling-and-treatment.html', 'comic')
 // ]
 
 let ai = [
@@ -1537,7 +1537,7 @@ let rouge = [
   <video controls src="./rouge/6e9990a4ef8b9b2e8fe0092de9979b13.mp4">no porn for you :(</video>
   <video controls src="./rouge/800960f326944481fc3de2941452acb4.mp4">no porn for you :(</video>
   ` +
-  `<br><br>the person who made the animations is ${addlink('https://rule34.xxx/index.php?page=post&s=list&tags=defaultuser12', 'defaultuser12')}`,
+  `<br><br>the person who made the animations is ${addlink('https://rule34..xxx/index.php?page=post&s=list&tags=defaultuser12', 'defaultuser12')}`,
   `
   ${linkedImage("/r34/rouge/298f9f2bb5f4881941a5d4a038236933e7cae526.webp")}
   ${linkedImage("/r34/rouge/ce35198226ec459f312a311c3c99abf00134b84e.webp")}
@@ -1941,11 +1941,11 @@ let beat_banger = [
   ""
 ]
 
-let xxx = [
+let .xxx = [
   header2("Images") +
   br +
   header2("Videos") +
-  linkedVideo('/r34/xxx/4gV-RaIL-cropped.mp4') +
-  linkedVideo('/r34/xxx/7f9a80477da9b79257c612642fa7843a.mp4') +
+  linkedVideo('/r34/.xxx/4gV-RaIL-cropped.mp4') +
+  linkedVideo('/r34/.xxx/7f9a80477da9b79257c612642fa7843a.mp4') +
   ""
 ]
