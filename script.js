@@ -1361,7 +1361,7 @@ document.addEventListener("DOMContentLoaded", function() {
     document.body.innerHTML += '<div id="sidebar"></div>'
     document.body.className = 'centerList'
     promiseLoadScript('/r34/porn.js').then(addSidebar(pornSidebar))
-    loadScript('/r34/autogen.js')
+    loadScript('/autogen/r34.js')
   }
   if (window.location.pathname.indexOf('/r34/puppysnackz') > -1) {
     document.body.innerHTML+=
@@ -1423,7 +1423,7 @@ document.addEventListener("DOMContentLoaded", function() {
     document.body.innerHTML = pornSidebar
   }
   // if (window.location.pathname.indexOf('/r34/.autogen/') > -1) {
-  //   promiseLoadScript('/r34/autogen.js').then(addSidebar(autogen_pages))
+  //   promiseLoadScript('/autogen/r34.js').then(addSidebar(autogen_pages))
   // }
 
   if (window.location.pathname.indexOf('/r34/hololive') > -1) {
