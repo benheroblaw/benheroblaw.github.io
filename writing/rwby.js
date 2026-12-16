@@ -353,11 +353,11 @@ let rwby_DRAFT = [
 
       Weiss is the first and most capable volunteer. After a few seconds of nobody else raising any hands, she strides down to the center of the classroom, drawing her needle of a sword.
 
-      The Grimm is released, a small dog- or wolf-shaped one. It circles around Weiss, and she circles right back.
+      The Grimm is released, a small wolf-shaped one. It circles around Weiss, and she circles right back.
 
       Once it gets around to attacking, she moves in counterattack, letting it attempt a strike and parrying, riposting a stab into its chest. She avoids its vital organs, though.
 
-      Something somewhere in my wanting-to-be-empty brain analyses her as she fights, now that I have room to breathe. She uses sets of patterns, making a line of moves that always follow each other. Each maneuver is cold, practiced to perfection, and possibly running on autopilot. If I move fast enough, I could goad her into an attack and counter the move I know is coming next, and she should continue the pattern and give me an opening.
+      Something somewhere in my wanting-to-be-empty brain analyses her as she continues to fight, now that I have room to breathe. She uses sets of patterns, making a line of moves that always follow each other. Each maneuver is cold, practiced to perfection, and possibly running on autopilot. If I move fast enough, I could goad her into an attack and counter the move I know is coming next, and she should continue the pattern and give me an opening.
 
       Weiss fights with patterns, memorized moves and the flow between them. I memorize the weight and feel of my weapon, trying to learn the tool rather than its usage.
 
@@ -366,7 +366,39 @@ let rwby_DRAFT = [
       Weiss walks back to her seat, the teacher spews more information that I already knew, and we move on to the next class.
       </span>`
     )
-  )
+  ),
+
+  chapter("3.1", "<span class=\"ruby\">Ruby</span>",
+    paragraph(
+      `<span class="ruby">I slither into my seat, trying to put on an image of pleasantness, or at the very least, not look like a villain with a grudge against the world. It's just... I'm a little shaken getting yanked from the euphoria of battle into being <i>normal</i> like that. Forcing myself back into the confines of humanity takes a second, even when the fight is over.
+
+      I glance up at the professor, standing behind his desk and watching the tide of people flood his room. He wears a dark green suit, and seems to be a fellow enjoyer of turtlenecks. His hair is silvery-white, but the sense of age and wisdom about him comes from the look on his face. An almost grim set of the mouth, hardness in his eyes masked to some degree.
+
+      Instead of introducing himself or greeting us, he asks, <span class="ozpin">"What do you think the biggest danger of power is?"</span>
+
+      The class is silent, chewing on his question. He glances around the room, locking eyes with a few people.
+
+      Eventually, Weiss says, <span class="weiss">"Corruption?"</span>
+
+      <span class="ozpin">"That is one thing,"</span> he says, <span class="ozpin">"but does corruption come from power alone?"</span>
+
+      Weiss stares at him, one eyebrow raised.
+
+      <span class="ozpin">"Power allows a person to surround themself with people who will agree with whatever they say, and that will certainly corrupt someone. But I think that power isn't quite the reason."</span>
+
+      For some reason, he takes the moment to look at <i>me</i>, as if I would have an answer instead of a hunch.
+
+      Power is <i>intoxicating</i>, it makes people want to be around you, it makes people see you as one of them. When people just don't listen, there's a piece of everyone that thinks, <i>What if I could just</i> make <i>them</i>?
+
+      <span class="ruby-speaking">"Power speaks to people,"</span> I say. <span class="ruby-speaking">"Power speaks better that you ever could, and it's a language everyone understands. When someone refuses to listen to <i>you</i>, power will make them."
+      
+      "Power lets you exist, it lets you be a person. Power is dangerous because it allows people to carve out a place for themselves, and some people will happily carve through others if they're in the way."</span>
+      
+      Everyone is staring at me as if I'm crazy.
+      
+      The professor simply nods.</span>`
+    )
+  ),
 
 ]
 

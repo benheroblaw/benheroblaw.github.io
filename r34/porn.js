@@ -1941,7 +1941,7 @@ let beat_banger = [
   ""
 ]
 
-let .xxx = [
+let xxx = [
   header2("Images") +
   br +
   header2("Videos") +

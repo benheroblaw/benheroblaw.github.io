@@ -11,6 +11,7 @@ let autogen_pages = [
   addLink('/r34/.autogen/bocchi.html', 'bocchi') +
   addLink('/r34/.autogen/bonkge.html', 'bonkge') +
   addLink('/r34/.autogen/cavestory.html', 'cavestory') +
+  addLink('/r34/.autogen/chizubuns.html', 'chizubuns') +
   addLink('/r34/.autogen/ddlc.html', 'ddlc') +
   addLink('/r34/.autogen/deltarune.html', 'deltarune') +
   addLink('/r34/.autogen/dragon-maid.html', 'dragon-maid') +
@@ -50,6 +51,7 @@ let autogen_pages = [
   addLink('/r34/.autogen/unsorted.html', 'unsorted') +
   addLink('/r34/.autogen/vocaloid.html', 'vocaloid') +
   addLink('/r34/.autogen/xenopavilia.html', 'xenopavilia') +
+  addLink('/r34/.autogen/zinniathemaid.html', 'zinniathemaid') +
   addLink('/r34/.autogen/zko.html', 'zko') +
   addLink('/r34/.autogen/zonkpunch.html', 'zonkpunch') +
   ""
@@ -278,6 +280,58 @@ header2("Video 2") +
 
 ]
 
+let autogen_chizubuns = [
+  header2("Images") +
+  linkedImage('/r34/chizubuns/20260402_223948.webp') +
+  linkedImage('/r34/chizubuns/20260402_225647.webp') +
+  linkedImage('/r34/chizubuns/20260407_212623.webp') +
+  linkedImage('/r34/chizubuns/20260420_171645.webp') +
+  linkedImage('/r34/chizubuns/20260421_042200.webp') +
+  linkedImage('/r34/chizubuns/20260518_023700.webp') +
+  linkedImage('/r34/chizubuns/20260518_023836.webp') +
+  linkedImage('/r34/chizubuns/20260521_083614.webp') +
+  linkedImage('/r34/chizubuns/20260624_223310.webp') +
+  linkedImage('/r34/chizubuns/HMtlET8aUAEan8J.webp') +
+  linkedImage('/r34/chizubuns/HYeGPUhbgAAqIJs.webp') +
+  linkedImage('/r34/chizubuns/IMG_1787.webp') +
+  linkedImage('/r34/chizubuns/Mars_nude_selfie_alt_comm.webp') +
+  linkedImage('/r34/chizubuns/NAUh.webp') +
+  linkedImage('/r34/chizubuns/Quint_alt.webp') +
+  linkedImage('/r34/chizubuns/SPOILER_hf.webp') +
+  linkedImage('/r34/chizubuns/SPOILER_pop.webp') +
+  linkedImage('/r34/chizubuns/Screenshot_2026-11-06_010122.webp') +
+  linkedImage('/r34/chizubuns/Screenshot_2026-12-13_090509.webp') +
+  linkedImage('/r34/chizubuns/Teran.webp') +
+  linkedImage('/r34/chizubuns/bird_alat.webp') +
+  linkedImage('/r34/chizubuns/boob.webp') +
+  linkedImage('/r34/chizubuns/image.webp') +
+  linkedImage('/r34/chizubuns/image1.webp') +
+  linkedImage('/r34/chizubuns/image10.webp') +
+  linkedImage('/r34/chizubuns/image11.webp') +
+  linkedImage('/r34/chizubuns/image13.webp') +
+  linkedImage('/r34/chizubuns/image14.webp') +
+  linkedImage('/r34/chizubuns/image2.webp') +
+  linkedImage('/r34/chizubuns/image3.webp') +
+  linkedImage('/r34/chizubuns/image4.webp') +
+  linkedImage('/r34/chizubuns/image5.webp') +
+  linkedImage('/r34/chizubuns/image6.webp') +
+  linkedImage('/r34/chizubuns/image7.webp') +
+  linkedImage('/r34/chizubuns/image8.webp') +
+  linkedImage('/r34/chizubuns/image9.webp') +
+  linkedImage('/r34/chizubuns/lil.webp') +
+  linkedImage('/r34/chizubuns/nsfw.webp') +
+  linkedImage('/r34/chizubuns/patreon.webp') +
+  linkedImage('/r34/chizubuns/rendercombined.webp') +
+  linkedImage('/r34/chizubuns/selfie_fix.webp') +
+  linkedImage('/r34/chizubuns/tit.webp') +
+  "",
+
+  header2("GIFs") +
+  pausingGif('/r34/chizubuns/gifs/first_image/STARVING_KITTY_RELEASED_GIF.webp', '/r34/chizubuns/gifs/STARVING_KITTY_RELEASED_GIF.gif') +
+  "",
+
+]
+
 let autogen_ddlc = [
   header2("Images") +
   linkedImage('/r34/ddlc/30635c4327fe3ea42625ad7f95c30576.webp') +
@@ -470,6 +524,7 @@ let autogen_guilty_gear = [
   linkedImage('/r34/guilty-gear/92d65e969bea5ecc69aa933de9e4a4f4.webp') +
   linkedImage('/r34/guilty-gear/98ffc63358caefb12ab00a04f6306faa.webp') +
   linkedImage('/r34/guilty-gear/a212e73ae88a5e69de0665b69e5a9fc6.webp') +
+  linkedImage('/r34/guilty-gear/a5be8ee29f78f546d09514f0e0b0029b.webp') +
   linkedImage('/r34/guilty-gear/b71fb2c4654d94983da2f5a862c3156f.webp') +
   linkedImage('/r34/guilty-gear/b7389361ecd1d7011d2d275870c8420d.webp') +
   linkedImage('/r34/guilty-gear/bae8a4e1e62c37cbb050656c63b95351.webp') +
@@ -1996,6 +2051,18 @@ let autogen_xenopavilia = [
   header2("Images") +
   linkedImage('/r34/xenopavilia/xenopavilia.bsky.social-3mvletwombc2j.webp') +
   linkedImage('/r34/xenopavilia/xenopavilia.bsky.social-3mvyw3iujk22k.webp') +
+  "",
+
+]
+
+let autogen_zinniathemaid = [
+  header2("Images") +
+  linkedImage('/r34/zinniathemaid/faace0ea8867343011f19f34e5c62432.webp') +
+  "",
+
+  header2("Videos") +
+  linkedVideo('/r34/zinniathemaid/4b46c04b8afdcb33bfbd76f6add40787.mp4') +
+  linkedVideo('/r34/zinniathemaid/ad03cd43e3238b987fc60531a7019203.mp4') +
   "",
 
 ]

@@ -36,6 +36,11 @@ h1>.blake, h2>blake {
     font-family: "Architects Daughter", sans-serif;
 }
 
+.ozpin {
+    color: white;
+    text-shadow: 0px 0px 10px #0a0;
+}
+
 .censor {
     text-shadow: none;
 }
