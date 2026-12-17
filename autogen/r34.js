@@ -22,6 +22,7 @@ let autogen_pages = [
   addLink('/autogen/r34/hentai.html', 'hentai') +
   addLink('/autogen/r34/hololive.html', 'hololive') +
   addLink('/autogen/r34/hoyo.html', 'hoyo') +
+  addLink('/autogen/r34/huffslove.html', 'huffslove') +
   addLink('/autogen/r34/irl.html', 'irl') +
   addLink('/autogen/r34/khartemis.html', 'khartemis') +
   addLink('/autogen/r34/limebreaker.html', 'limebreaker') +
@@ -51,7 +52,6 @@ let autogen_pages = [
   addLink('/autogen/r34/unsorted.html', 'unsorted') +
   addLink('/autogen/r34/vocaloid.html', 'vocaloid') +
   addLink('/autogen/r34/xenopavilia.html', 'xenopavilia') +
-  addLink('/autogen/r34/xxx.html', 'xxx') +
   addLink('/autogen/r34/zinniathemaid.html', 'zinniathemaid') +
   addLink('/autogen/r34/zko.html', 'zko') +
   addLink('/autogen/r34/zonkpunch.html', 'zonkpunch') +
@@ -98,6 +98,11 @@ let autogen_argonchann = [
   linkedImage('/r34/argonchann/eb67acf1a734b1e02d783951e4832d34.webp') +
   linkedImage('/r34/argonchann/f0f866600473a3019f94ca3a44d19157.webp') +
   linkedImage('/r34/argonchann/f294d829505dec3dfd54258c6612c93b.webp') +
+  "",
+
+  header2("GIFs") +
+  pausingGif('/r34/argonchann/gifs/first_image/f37ed68fee83db96c9cc6a97f3a15be9-1.webp', '/r34/argonchann/gifs/f37ed68fee83db96c9cc6a97f3a15be9-1.gif') +
+  pausingGif('/r34/argonchann/gifs/first_image/f37ed68fee83db96c9cc6a97f3a15be9.webp', '/r34/argonchann/gifs/f37ed68fee83db96c9cc6a97f3a15be9.gif') +
   "",
 
   header2("Videos") +
@@ -167,6 +172,7 @@ let autogen_blue_archive = [
 let autogen_bocchi = [
   header2("Images") +
   linkedImage('/r34/bocchi/0aef6c0e916ba25f8d518ab8430f4882.webp') +
+  linkedImage('/r34/bocchi/10b88c123c6e9d162136887b00e80e46.webp') +
   linkedImage('/r34/bocchi/1bc5a636276ff7e8dce80969551e6066.webp') +
   linkedImage('/r34/bocchi/1cd21de870dbdb79e16fcfd176aa144a.webp') +
   linkedImage('/r34/bocchi/228e7c0238681de29e3b838e6b875e85.webp') +
@@ -183,6 +189,7 @@ let autogen_bocchi = [
   linkedImage('/r34/bocchi/6bf6e9d57763d65effd91f29823acc16.webp') +
   linkedImage('/r34/bocchi/71550500b039825b1df3bf63f786e9d2.webp') +
   linkedImage('/r34/bocchi/71a5d7b27f8350cb2b123aa53c68159c.webp') +
+  linkedImage('/r34/bocchi/78bd59d53ee1058e0141e5820177671a.webp') +
   linkedImage('/r34/bocchi/93351c6997d67c09b29990373767758b.webp') +
   linkedImage('/r34/bocchi/9f5efe69f8e84d1ec12d55df990f2272.webp') +
   linkedImage('/r34/bocchi/a241370dc160bf79f2bea8a60551e4f5.webp') +
@@ -191,6 +198,7 @@ let autogen_bocchi = [
   linkedImage('/r34/bocchi/a9e8f1c2df8303187b8a932e5cbd0bd2.webp') +
   linkedImage('/r34/bocchi/b0b29e2e45d9d7b33a716302264e8da8.webp') +
   linkedImage('/r34/bocchi/c5b90515183678c8580c91fd06c73904.webp') +
+  linkedImage('/r34/bocchi/d6fdb41e6136e348ca4bbd906126b4ab.webp') +
   linkedImage('/r34/bocchi/d87057f630fb6f58c90252e409da9cce.webp') +
   linkedImage('/r34/bocchi/dfbfe3c919b2cb3b399a912203581da5.webp') +
   linkedImage('/r34/bocchi/dfda0c36aeb4dc2f926c9fb3cd530887b22ae723.webp') +
@@ -311,6 +319,8 @@ let autogen_chizubuns = [
   linkedImage('/r34/chizubuns/image11.webp') +
   linkedImage('/r34/chizubuns/image13.webp') +
   linkedImage('/r34/chizubuns/image14.webp') +
+  linkedImage('/r34/chizubuns/image15.webp') +
+  linkedImage('/r34/chizubuns/image16.webp') +
   linkedImage('/r34/chizubuns/image2.webp') +
   linkedImage('/r34/chizubuns/image3.webp') +
   linkedImage('/r34/chizubuns/image4.webp') +
@@ -887,6 +897,7 @@ let autogen_hoyo = [
   linkedImage('/r34/hoyo/3908f7fbf0933106c2a2b5bd9f749923.webp') +
   linkedImage('/r34/hoyo/442dc92d50d51bed95ce17bff7c863b6.webp') +
   linkedImage('/r34/hoyo/48f790b7766b0e13abd19bd54d900fc9.webp') +
+  linkedImage('/r34/hoyo/4c62fc9088f941191b3114a25cc3ca3a.webp') +
   linkedImage('/r34/hoyo/52a4a98170878f863b620f7020ef9c09.webp') +
   linkedImage('/r34/hoyo/704e76bbd58f35136fcba051067b0adb.webp') +
   linkedImage('/r34/hoyo/80e94bbac2354ba11bdb8afb5affb5d4.webp') +
@@ -916,6 +927,30 @@ let autogen_hoyo = [
 header2("Video 2") +
   linkedVideo('/r34/hoyo/ec78f60a85a2b689cf3f3f80d31ee80a.mp4') +
   linkedVideo('/r34/hoyo/f54a60c56ebaec3c01f8fdbaacd05ead.mp4') +
+  "",
+
+]
+
+let autogen_huffslove = [
+  header2("Images") +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3lvbid5mjfk27.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3m3s7gaymlk2p.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3m5c2igzg4c2y.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3m5m6pziqxk2s.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3mcfjyx4l7k23.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3mckkuonqbs2q.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3mcpln6jlzs2i-1.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3mcpln6jlzs2i-2.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3mcpln6jlzs2i-3.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3mkqghtydqs26.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3mkqgl4sbwc2t.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3mwt7mti7dk22.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3mx5b64lsk22q.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3mz4fooniic2w.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3n4kurxnwt22x.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3n4uwpetwp225-1.webp') +
+  linkedImage('/r34/huffslove/huffslove.bsky.social-3n4uwpetwp225-2.webp') +
+  linkedImage('/r34/huffslove/princesshunter.bsky.social-3montuwumkk2w.webp') +
   "",
 
 ]
@@ -1846,6 +1881,9 @@ let autogen_unsorted = [
   linkedImage('/r34/unsorted/chachami.bsky.social-3n4am7jz6ck2g.webp') +
   linkedImage('/r34/unsorted/chachami.bsky.social-3n4d4ntang22e.webp') +
   linkedImage('/r34/unsorted/oriori937182.bsky.social-3n4hr2ckj2s2h.webp') +
+  linkedImage('/r34/unsorted/shamashiel.bsky.social-3mbwuz2azjk25-1.webp') +
+  linkedImage('/r34/unsorted/shamashiel.bsky.social-3mbwuz2azjk25-2.webp') +
+  linkedImage('/r34/unsorted/unyindraws.bsky.social-3mc2bhumip22m.webp') +
   linkedImage('/r34/unsorted/vonepitaph.bsky.social-3n4i5bf6tfc2q.webp') +
   linkedImage('/r34/unsorted/why_mr_newgrounds.webp') +
   "",
@@ -2054,9 +2092,6 @@ let autogen_xenopavilia = [
   linkedImage('/r34/xenopavilia/xenopavilia.bsky.social-3mvyw3iujk22k.webp') +
   "",
 
-]
-
-let autogen_xxx = [
 ]
 
 let autogen_zinniathemaid = [

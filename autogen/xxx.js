@@ -2,10 +2,29 @@
 let autogen_xxx_pages = [
   header1('Autogen') +
   '<span class="blue" onclick=\'addSidebar(pornSidebar)\' style="text-decoration: underline #0ff; cursor: pointer;"><span>Back</span></span>' + '<br>' + '<br>' +
+  addLink('/autogen/xxx/bocchi.html', 'bocchi') +
   addLink('/autogen/xxx/irl.html', 'irl') +
   addLink('/autogen/xxx/unsorted.html', 'unsorted') +
   ""
   + '<br>' + '<br>'
+]
+
+let autogen_xxx_bocchi = [
+  header2("Images") +
+  linkedImage('/r34/xxx/bocchi/2f265f30dbbe4e2a80ec4caadaa58036.webp') +
+  linkedImage('/r34/xxx/bocchi/307404e5a68f7c5ae0dcfc90e983e322.webp') +
+  linkedImage('/r34/xxx/bocchi/758d470aded8cd511d3ba527082d7830.webp') +
+  linkedImage('/r34/xxx/bocchi/c1f7688797a8f7229c664530521c13d8.webp') +
+  linkedImage('/r34/xxx/bocchi/ca41bbc7860ddda1bdda53fe46d1fb1a.webp') +
+  linkedImage('/r34/xxx/bocchi/d715da3fe54c1f852cc388a93fbe359c.webp') +
+  linkedImage('/r34/xxx/bocchi/e22ecb6f7bf97490ab089041787c5fc7.webp') +
+  "",
+
+  header2("GIFs") +
+  pausingGif('/r34/xxx/bocchi/gifs/first_image/5baed9069bffc6c0b671a182def543f8.webp', '/r34/xxx/bocchi/gifs/5baed9069bffc6c0b671a182def543f8.gif') +
+  pausingGif('/r34/xxx/bocchi/gifs/first_image/ab9b1022cc5ec3227b8b10ba432aa66b.webp', '/r34/xxx/bocchi/gifs/ab9b1022cc5ec3227b8b10ba432aa66b.gif') +
+  "",
+
 ]
 
 let autogen_xxx_irl = [
