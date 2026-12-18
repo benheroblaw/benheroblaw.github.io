@@ -111,6 +111,12 @@ addLink("/r34/hololive/kronii_uma_breeding_mount.html", "kronii uma breeding mou
 addLink("/r34/hololive/kronii_party.html", "kronii party") +
 ""
 
+let tenkSidebar = header1("Viewers") +
+addLink("/r34/tenk/comic.html", "comic") +
+addLink("/r34/tenk/comic2.html", "comic") +
+addLink("/r34/tenk/comic3.html", "comic") +
+""
+
 var program = [
     '(^///^) ',
     "(o///o) ",
@@ -1433,6 +1439,12 @@ document.addEventListener("DOMContentLoaded", function() {
   else if (window.location.pathname.indexOf('/r34/.autogen/hololive') > -1) {
     addElement("div", "sidebar2")
     addSidebar(pornSidebar, holoSidebar)
+  }
+
+  if (window.location.pathname.indexOf('/r34/tenk/comic') > -1) {
+    gewi("sidebar2").remove()
+    addElement("div", "sidebar2")
+    addSidebar(pornSidebar, tenkSidebar)
   }
 
   if (window.location.pathname.indexOf('/writing/') > -1) {
