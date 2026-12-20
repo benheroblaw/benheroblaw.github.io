@@ -43,6 +43,14 @@ let rwby_DRAFT = [
       ``
     ), false
   ),
+  '<br><h2>chars</h2><h1><span class="violet">Violet</span> (Jamie) <span class="violet">Garden</span></h1>' +
+  background(
+    paragraph(
+      `really, really good at Guilty Gear/BlazBlue/Marvel vs Capcom/fighting games in general (that's how she met ruby)
+
+      her weapon is called <span class="violet">Lilac</span> "<span class="violet">Stems</span>" / "<span class="violet">Thorns</span>"; a pair of forearm crutches that can turn into blades and firearms <small>(in typical rwby fashion)</small>`
+    ), false
+  ),
 
   chapter('', 'plot?',
     paragraph(
@@ -50,7 +58,9 @@ let rwby_DRAFT = [
 
       Duels Winter Schnee bc Winter showed up at Beacon to fight Weiss's girlfriend
 
-      The thing where some school shooter guy shows up at Beacon and Ozpin says "Sic 'em"`
+      The thing where some school shooter guy shows up at Beacon and Ozpin says "Sic 'em"
+
+      Ruby "fights" with a teacher because they were showing up late and leaving early without saying anything, going to help Violet, and the teacher asks why she doesn't just use mobility aids: "You can argue with her about that." `
     )
   ),
 
@@ -391,11 +401,11 @@ let rwby_DRAFT = [
       Power is <i>intoxicating</i>, it makes people want to be around you, it makes people see you as one of them. When people just don't listen, there's a piece of everyone that thinks, <i>What if I could just</i> make <i>them</i>?
 
       <span class="ruby-speaking">"Power speaks to people,"</span> I say. <span class="ruby-speaking">"Power speaks better that you ever could, and it's a language everyone understands. When someone refuses to listen to <i>you</i>, power will make them."
-      
+
       "Power lets you exist, it lets you be a person. Power is dangerous because it allows people to carve out a place for themselves, and some people will happily carve through others if they're in the way."</span>
-      
+
       Everyone is staring at me as if I'm crazy.
-      
+
       The professor simply nods.</span>`
     )
   ),
