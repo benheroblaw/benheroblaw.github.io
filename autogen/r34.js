@@ -17,6 +17,7 @@ let autogen_pages = [
   addLink('/autogen/r34/dragon-maid.html', 'dragon-maid') +
   addLink('/autogen/r34/drunken-goddess-reflux.html', 'drunken-goddess-reflux') +
   addLink('/autogen/r34/edith-is-dead.html', 'edith-is-dead') +
+  addLink('/autogen/r34/geni.html', 'geni') +
   addLink('/autogen/r34/guilty-gear.html', 'guilty-gear') +
   addLink('/autogen/r34/hard-degen.html', 'hard-degen') +
   addLink('/autogen/r34/hentai.html', 'hentai') +
@@ -519,6 +520,13 @@ let autogen_edith_is_dead = [
 
 ]
 
+let autogen_geni = [
+  header2("Images") +
+  linkedImage('/r34/geni/nopinkdoggo.bsky.social-3n55fkjm3p22n.webp') +
+  "",
+
+]
+
 let autogen_guilty_gear = [
   header2("Images") +
   linkedImage('/r34/guilty-gear/0ac41691f131bdf1ab7ed3d7442126f4.webp') +
@@ -976,6 +984,7 @@ let autogen_irl = [
 
   header2("GIFs") +
   pausingGif('/r34/irl/gifs/first_image/73833892cd2d7cae08779dc27dc67ccb.webp', '/r34/irl/gifs/73833892cd2d7cae08779dc27dc67ccb.gif') +
+  pausingGif('/r34/irl/gifs/first_image/961e58784381d5761c8cab0e8c87b4df.webp', '/r34/irl/gifs/961e58784381d5761c8cab0e8c87b4df.gif') +
   "",
 
   header2("Video 1") +
@@ -1282,6 +1291,8 @@ let autogen_puddingDraws = [
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3mzyeiuqfvk25.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n25dozhl722h.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2cnevsmbc2r.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2erekhe7k25.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2ixhbcghs2w.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2jzyjqbuc2s-1.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2jzyjqbuc2s-2.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2jzyjqbuc2s-3.webp') +
@@ -1291,6 +1302,9 @@ let autogen_puddingDraws = [
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n2rcrann4c2u.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n35k6uerls2o.webp') +
   linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n3ab7jlvds2s.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n4nkrabtis2n.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n4ppz6chu224.webp') +
+  linkedImage('/r34/puddingDraws/puddingdraws.bsky.social-3n4xwkv7tfk2t.webp') +
   "",
 
 ]
