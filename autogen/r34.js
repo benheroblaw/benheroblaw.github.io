@@ -83,6 +83,8 @@ let autogen_argonchann = [
   linkedImage('/r34/argonchann/4e7eccc34d5898843ea30cc5ad6ab6ea.webp') +
   linkedImage('/r34/argonchann/4eb57e99903e5be1cc6c7869da6939b7.webp') +
   linkedImage('/r34/argonchann/5e9269fba73ed64fd69565b17104cb4c.webp') +
+  linkedImage('/r34/argonchann/68bd6a666cb94c2c501c71bf15ecfbf9.webp') +
+  linkedImage('/r34/argonchann/6c7026f04eec2edc294d0330d289e771.webp') +
   linkedImage('/r34/argonchann/76fd09c45dbc5792afa77ff18cb8c4a7.webp') +
   linkedImage('/r34/argonchann/79d9162bf7f37ca00052eb864544050b.webp') +
   linkedImage('/r34/argonchann/8acc5e6efb18914c25e5592d2753820bbd6dd26b.webp') +
@@ -1180,7 +1182,17 @@ header2("Video 3") +
 
 let autogen_pokemon = [
   header2("Images") +
+  linkedImage('/r34/pokemon/13bef5ab47b07d99a231fbeaa5e157df.webp') +
+  linkedImage('/r34/pokemon/2134aa4dc550c79f259f94b308ed26566ec386a1.webp') +
+  linkedImage('/r34/pokemon/2cb6809b9943fb1745b66726c9ef95fc.webp') +
   linkedImage('/r34/pokemon/360fbc2ce01dc363b4212f15bc342e86.webp') +
+  linkedImage('/r34/pokemon/42bd9328e3c515e90c5084851605d59d.webp') +
+  linkedImage('/r34/pokemon/47709ea4661da21a826f6be2930df440.webp') +
+  linkedImage('/r34/pokemon/6862767afc46a5e6d1c4fab66bec518a.webp') +
+  linkedImage('/r34/pokemon/797a3717b36e2cb583e7135f20a45981.webp') +
+  linkedImage('/r34/pokemon/856c2ae07e935e5ce0f1ba0692f590ca3434d904.webp') +
+  linkedImage('/r34/pokemon/87712c855303352f6224211f036f8bbed2f6cff8.webp') +
+  linkedImage('/r34/pokemon/9b35141bc1fc327884c318053677afdb.webp') +
   linkedImage('/r34/pokemon/G3MFbz6bwAAm01u.webp') +
   linkedImage('/r34/pokemon/G3WcwL_a8AIRVxk.webp') +
   linkedImage('/r34/pokemon/G3iNQ8fXMAAK9nN.webp') +
@@ -1188,6 +1200,10 @@ let autogen_pokemon = [
   linkedImage('/r34/pokemon/IMG_0057.webp') +
   linkedImage('/r34/pokemon/IMG_0065.webp') +
   linkedImage('/r34/pokemon/IMG_0378.webp') +
+  linkedImage('/r34/pokemon/b4175760a58f2c2e87342de37f63720a.webp') +
+  linkedImage('/r34/pokemon/bed6d5fc718d9bd22a6968b726c00a82.webp') +
+  linkedImage('/r34/pokemon/bfc1e4facbd0159eef5f8f628aaf54235ace0ff8.webp') +
+  linkedImage('/r34/pokemon/ccc9a4b0d9dfa009b0fba13af0c7a20b.webp') +
   linkedImage('/r34/pokemon/cynthia-1.webp') +
   linkedImage('/r34/pokemon/cynthia-2.webp') +
   linkedImage('/r34/pokemon/cynthia-3.webp') +
@@ -1195,6 +1211,9 @@ let autogen_pokemon = [
   linkedImage('/r34/pokemon/cynthia-5.webp') +
   linkedImage('/r34/pokemon/cynthia-6.webp') +
   linkedImage('/r34/pokemon/cynthia-7.webp') +
+  linkedImage('/r34/pokemon/ee371cc7df181c9e2c609e4bc841a665.webp') +
+  linkedImage('/r34/pokemon/f7fdec181ff050d24a6c3133b8ddd752.webp') +
+  linkedImage('/r34/pokemon/f9b5e187ee8c227c35f8578a4d58a892.webp') +
   linkedImage('/r34/pokemon/fd9a037c3d4244de7aeabcbf53d710fb.webp') +
   linkedImage('/r34/pokemon/sample_1617c1c22e6c56515380574f1043d942.webp') +
   linkedImage('/r34/pokemon/sample_2c90a881824d53eb1088d574a1615b96.webp') +
@@ -1204,6 +1223,8 @@ let autogen_pokemon = [
   "",
 
   header2("GIFs") +
+  pausingGif('/r34/pokemon/gifs/first_image/1ca2ca4e9969a8692e37dd4ef7a9e919.webp', '/r34/pokemon/gifs/1ca2ca4e9969a8692e37dd4ef7a9e919.gif') +
+  pausingGif('/r34/pokemon/gifs/first_image/87ef9d80836b94ffdcf14d70c8294210.webp', '/r34/pokemon/gifs/87ef9d80836b94ffdcf14d70c8294210.gif') +
   pausingGif('/r34/pokemon/gifs/first_image/fd9a037c3d4244de7aeabcbf53d710fb.webp', '/r34/pokemon/gifs/fd9a037c3d4244de7aeabcbf53d710fb.gif') +
   "",
 
