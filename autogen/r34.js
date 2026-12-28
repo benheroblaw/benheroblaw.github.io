@@ -1928,6 +1928,7 @@ let autogen_unsorted = [
   linkedImage('/r34/unsorted/oriori937182.bsky.social-3n4hr2ckj2s2h.webp') +
   linkedImage('/r34/unsorted/shamashiel.bsky.social-3mbwuz2azjk25-1.webp') +
   linkedImage('/r34/unsorted/shamashiel.bsky.social-3mbwuz2azjk25-2.webp') +
+  linkedImage('/r34/unsorted/stellar_blade.webp') +
   linkedImage('/r34/unsorted/unyindraws.bsky.social-3mc2bhumip22m.webp') +
   linkedImage('/r34/unsorted/vonepitaph.bsky.social-3n4i5bf6tfc2q.webp') +
   linkedImage('/r34/unsorted/why_mr_newgrounds.webp') +
