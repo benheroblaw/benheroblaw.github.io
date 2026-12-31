@@ -6,7 +6,6 @@ let autogen_pages = [
   addLink('/autogen/r34/argonchann.html', 'argonchann') +
   addLink('/autogen/r34/audio.html', 'audio') +
   addLink('/autogen/r34/beat-banger.html', 'beat-banger') +
-  addLink('/autogen/r34/beckymastery.html', 'beckymastery') +
   addLink('/autogen/r34/beebspacemermaid.html', 'beebspacemermaid') +
   addLink('/autogen/r34/blue-archive.html', 'blue-archive') +
   addLink('/autogen/r34/bocchi.html', 'bocchi') +
@@ -19,7 +18,6 @@ let autogen_pages = [
   addLink('/autogen/r34/dragon-maid.html', 'dragon-maid') +
   addLink('/autogen/r34/drunken-goddess-reflux.html', 'drunken-goddess-reflux') +
   addLink('/autogen/r34/edith-is-dead.html', 'edith-is-dead') +
-  addLink('/autogen/r34/geni.html', 'geni') +
   addLink('/autogen/r34/guilty-gear.html', 'guilty-gear') +
   addLink('/autogen/r34/hard-degen.html', 'hard-degen') +
   addLink('/autogen/r34/hentai.html', 'hentai') +
@@ -150,9 +148,6 @@ let autogen_beat_banger = [
   pausingGif('/r34/beat-banger/gifs/first_image/mystic momo nude 6.webp', '/r34/beat-banger/gifs/mystic momo nude 6.gif') +
   "",
 
-]
-
-let autogen_beckymastery = [
 ]
 
 let autogen_beebspacemermaid = [
@@ -552,9 +547,6 @@ let autogen_edith_is_dead = [
   linkedVideo('/r34/edith-is-dead/edith-is-dead.bsky.social-3m2osj6zgg22q.mp4') +
   "",
 
-]
-
-let autogen_geni = [
 ]
 
 let autogen_guilty_gear = [
