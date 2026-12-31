@@ -18,6 +18,7 @@ let autogen_pages = [
   addLink('/autogen/r34/dragon-maid.html', 'dragon-maid') +
   addLink('/autogen/r34/drunken-goddess-reflux.html', 'drunken-goddess-reflux') +
   addLink('/autogen/r34/edith-is-dead.html', 'edith-is-dead') +
+  addLink('/autogen/r34/enrane.html', 'enrane') +
   addLink('/autogen/r34/guilty-gear.html', 'guilty-gear') +
   addLink('/autogen/r34/hard-degen.html', 'hard-degen') +
   addLink('/autogen/r34/hentai.html', 'hentai') +
@@ -234,6 +235,92 @@ header2("Video 2") +
 
 header2("Video 3") +
   linkedVideo('/r34/bonkge/Wolfy Harem Ver 2.mp4') +
+  "",
+
+  header2("Large Video 1") +
+  linkedVideo('/r34/bonkge/large/-Doge-1.mp4') +
+  linkedVideo('/r34/bonkge/large/2B+Ww 1.mp4') +
+  linkedVideo('/r34/bonkge/large/2B+Ww 2.mp4') +
+  linkedVideo('/r34/bonkge/large/2B_1.mp4') +
+  linkedVideo('/r34/bonkge/large/2B_Ver2.mp4') +
+  linkedVideo('/r34/bonkge/large/ASH-Wmp4.mp4') +
+"",
+
+header2("Large Video 2") +
+  linkedVideo('/r34/bonkge/large/Ada`s Happy New Year.mp4') +
+  linkedVideo('/r34/bonkge/large/Ashley Xmas Special.mp4') +
+  linkedVideo('/r34/bonkge/large/Bonk 1 ALT.mp4') +
+  linkedVideo('/r34/bonkge/large/Bonk 1.mp4') +
+  linkedVideo('/r34/bonkge/large/Bonk_2.mp4') +
+  linkedVideo('/r34/bonkge/large/Bonkge Evelynn Alt V1 2026.mp4') +
+"",
+
+header2("Large Video 3") +
+  linkedVideo('/r34/bonkge/large/Bonkge Evelynn Alt V2 2026.mp4') +
+  linkedVideo('/r34/bonkge/large/Bonkge Evelynn Alt V3 2026.mp4') +
+  linkedVideo('/r34/bonkge/large/Bonkge Evelynn Private Room 2026.mp4') +
+  linkedVideo('/r34/bonkge/large/Bonkge Live ft. KDA.mp4') +
+  linkedVideo('/r34/bonkge/large/Chun-Li Farm Special training 1.mp4') +
+  linkedVideo('/r34/bonkge/large/Chun-Li Farm Special training 2.mp4') +
+"",
+
+header2("Large Video 4") +
+  linkedVideo('/r34/bonkge/large/Elden Lord (Marika and wolf).mp4') +
+  linkedVideo('/r34/bonkge/large/Halloween Special (2).mp4') +
+  linkedVideo('/r34/bonkge/large/Halloween Special Ver 1.mp4') +
+  linkedVideo('/r34/bonkge/large/Halloween Special Ver 2.mp4') +
+  linkedVideo('/r34/bonkge/large/Halloween Special.mp4') +
+  linkedVideo('/r34/bonkge/large/Hinata x Wolfy Nude.mp4') +
+"",
+
+header2("Large Video 5") +
+  linkedVideo('/r34/bonkge/large/Hinata x Wolfy sound.mp4') +
+  linkedVideo('/r34/bonkge/large/Honoka And The Big Horny Werewolf.mp4') +
+  linkedVideo('/r34/bonkge/large/Honoka and Marie Rose - Double Time.mp4') +
+  linkedVideo('/r34/bonkge/large/Honoka`s Night Walk.mp4') +
+  linkedVideo('/r34/bonkge/large/Ivy + wolfy 1.mp4') +
+  linkedVideo('/r34/bonkge/large/Ivy + wolfy 2.mp4') +
+"",
+
+header2("Large Video 6") +
+  linkedVideo('/r34/bonkge/large/KDA Life.mp4') +
+  linkedVideo('/r34/bonkge/large/Lulu\'s Hidden Affair.mp4') +
+  linkedVideo('/r34/bonkge/large/Matsumoto x Wolf V2.mp4') +
+  linkedVideo('/r34/bonkge/large/Matsumoto x Wolf.mp4') +
+  linkedVideo('/r34/bonkge/large/Momiji.mp4') +
+  linkedVideo('/r34/bonkge/large/Morrigan Aesland Halloween Special.mp4') +
+"",
+
+header2("Large Video 7") +
+  linkedVideo('/r34/bonkge/large/Night Walk 2_V2.mp4') +
+  linkedVideo('/r34/bonkge/large/Nyotengu HoneyMoon.mp4') +
+  linkedVideo('/r34/bonkge/large/Panam Alt.mp4') +
+  linkedVideo('/r34/bonkge/large/Panam ver 1.mp4') +
+  linkedVideo('/r34/bonkge/large/Panam ver 2.mp4') +
+  linkedVideo('/r34/bonkge/large/Panam.mp4') +
+"",
+
+header2("Large Video 8") +
+  linkedVideo('/r34/bonkge/large/R-D.mp4') +
+  linkedVideo('/r34/bonkge/large/Raven Loves Doggy.mp4') +
+  linkedVideo('/r34/bonkge/large/Sarah Bryant X Horse.mp4') +
+  linkedVideo('/r34/bonkge/large/Scarlett and Wolfy Full ver 1.mp4') +
+  linkedVideo('/r34/bonkge/large/Scarlett and Wolfy Full ver 2.mp4') +
+  linkedVideo('/r34/bonkge/large/Scarlett and Wolfy ver a.mp4') +
+"",
+
+header2("Large Video 9") +
+  linkedVideo('/r34/bonkge/large/Scarlett and Wolfy ver b.mp4') +
+  linkedVideo('/r34/bonkge/large/Tifa x WWolf v1.mp4') +
+  linkedVideo('/r34/bonkge/large/Tifa x WWolf v2.mp4') +
+  linkedVideo('/r34/bonkge/large/Widowmaker.mp4') +
+  linkedVideo('/r34/bonkge/large/Wolf Harem ALT.mp4') +
+  linkedVideo('/r34/bonkge/large/Wolf Harem Ver 2.mp4') +
+"",
+
+header2("Large Video 10") +
+  linkedVideo('/r34/bonkge/large/Wolfy 1.mp4') +
+  linkedVideo('/r34/bonkge/large/Wolfy S.mp4') +
   "",
 
 ]
@@ -501,6 +588,10 @@ let autogen_dragon_maid = [
   linkedVideo('/r34/dragon-maid/05a4a9f6e02acf99e1300d7a9a9562dc.mp4') +
   "",
 
+  header2("Large Videos") +
+  linkedVideo('/r34/dragon-maid/large/a7a104292c082f53c5b87e0c39d90cdc.mp4') +
+  "",
+
 ]
 
 let autogen_drunken_goddess_reflux = [
@@ -545,6 +636,20 @@ let autogen_edith_is_dead = [
 
   header2("Videos") +
   linkedVideo('/r34/edith-is-dead/edith-is-dead.bsky.social-3m2osj6zgg22q.mp4') +
+  "",
+
+]
+
+let autogen_enrane = [
+  header2("Videos") +
+  linkedVideo('/r34/enrane/xipa goatchan 10sloop.mp4') +
+  "",
+
+  header2("Large Videos") +
+  linkedVideo('/r34/enrane/large/grimgrim goatbeach.mp4') +
+  linkedVideo('/r34/enrane/large/kaptivate goat-chan.mp4') +
+  linkedVideo('/r34/enrane/large/xipa goatchan long.mp4') +
+  linkedVideo('/r34/enrane/large/xipa goatchan tan long.mp4') +
   "",
 
 ]
@@ -818,6 +923,28 @@ header2("Video 3") +
   linkedVideo('/r34/hard-degen/harddegenerate.bsky.social-3lay66gppyc2i.mp4') +
   "",
 
+  header2("Large Video 1") +
+  linkedVideo('/r34/hard-degen/large/(2021)Hard-Degenerate - The Princesses Sleepover.mp4') +
+  linkedVideo('/r34/hard-degen/large/(2022)Amy_Lines-futa.mp4') +
+  linkedVideo('/r34/hard-degen/large/(2022)Amy_Lines-pussy.mp4') +
+  linkedVideo('/r34/hard-degen/large/(2022)Cia_captures_Midna.mp4') +
+  linkedVideo('/r34/hard-degen/large/(2022)FnE_Tansho.mp4') +
+  linkedVideo('/r34/hard-degen/large/(2022)Rosa_Halloween.mp4') +
+"",
+
+header2("Large Video 2") +
+  linkedVideo('/r34/hard-degen/large/(2022)Summer Squid Shorts.mp4') +
+  linkedVideo('/r34/hard-degen/large/0f714af8fb50d5edb9cb2c11f51d2296.mp4') +
+  linkedVideo('/r34/hard-degen/large/Big_Rosalina.mp4') +
+  linkedVideo('/r34/hard-degen/large/Bowsette_Defeated_A.mp4') +
+  linkedVideo('/r34/hard-degen/large/Bowsette_Defeated_B.mp4') +
+  linkedVideo('/r34/hard-degen/large/HardDegenerate_Dragon_Maid.mp4') +
+"",
+
+header2("Large Video 3") +
+  linkedVideo('/r34/hard-degen/large/HardDegenerate_Haydee_assembly_line.mp4') +
+  "",
+
 ]
 
 let autogen_hentai = [
@@ -843,6 +970,10 @@ let autogen_hentai = [
   linkedImage('/r34/hentai/edd058cf6a194712dd627f109cd81283.webp') +
   linkedImage('/r34/hentai/f84c304f7e49f9a271bd8b37abeb35b1.webp') +
   linkedImage('/r34/hentai/fa4f7536269d888338ea3e0a874669ac0d5fd118.webp') +
+  "",
+
+  header2("Large Videos") +
+  linkedVideo('/r34/hentai/large/687.mp4') +
   "",
 
 ]
@@ -964,6 +1095,13 @@ header2("Video 2") +
   linkedVideo('/r34/hoyo/f54a60c56ebaec3c01f8fdbaacd05ead.mp4') +
   "",
 
+  header2("Large Videos") +
+  linkedVideo('/r34/hoyo/large/34c3bc3db74c4d173d34a7980a9d6fbf.mp4') +
+  linkedVideo('/r34/hoyo/large/4a01748b81dc69d89e35f176b501bf02.mp4') +
+  linkedVideo('/r34/hoyo/large/845f82cd2d82654bd5a2bc595c1e4291.mp4') +
+  linkedVideo('/r34/hoyo/large/c9ff5924ffc8b9d47d8d052a12b5b2f3.mp4') +
+  "",
+
 ]
 
 let autogen_huffslove = [
@@ -1022,6 +1160,11 @@ let autogen_irl = [
 "",
 
 header2("Video 2") +
+  "",
+
+  header2("Large Videos") +
+  linkedVideo('/r34/irl/large/4gV_RaIL.mp4') +
+  linkedVideo('/r34/irl/large/Toy is too small for my big cock.mp4') +
   "",
 
 ]
@@ -1132,6 +1275,11 @@ header2("Video 3") +
   linkedVideo('/r34/new-folder/f8edf92043cf883d4c3656c9faca12ba.mp4') +
   "",
 
+  header2("Large Videos") +
+  linkedVideo('/r34/new-folder/large/7a26de48973892e46d434cb82cc3d67f.mp4') +
+  linkedVideo('/r34/new-folder/large/aca7adc5ceab98de67d3da721e9a5e01.mp4') +
+  "",
+
 ]
 
 let autogen_onigiriarts = [
@@ -1175,6 +1323,11 @@ let autogen_overwatch = [
   linkedVideo('/r34/overwatch/0613404b3ab356f7ef92b2ade525805e.mp4') +
   "",
 
+  header2("Large Videos") +
+  linkedVideo('/r34/overwatch/large/68f220fe4e9421139909761433fd6a72.mp4') +
+  linkedVideo('/r34/overwatch/large/b401092f3dfadba0687640e55945301a.mp4') +
+  "",
+
 ]
 
 let autogen_phub = [
@@ -1199,6 +1352,27 @@ header2("Video 2") +
 header2("Video 3") +
   linkedVideo('/r34/phub/compressO-idk.mp4') +
   linkedVideo('/r34/phub/phub intro.mp4') +
+  "",
+
+  header2("Large Video 1") +
+  linkedVideo('/r34/phub/large/HANDJOB PORN _3 COMPILATION.mp4') +
+  linkedVideo('/r34/phub/large/HOTTEST TITFUCK _3 COMPILATION.mp4') +
+  linkedVideo('/r34/phub/large/Hentai Handjob and Titfuck.mp4') +
+  linkedVideo('/r34/phub/large/My femboy stepbro fucked my transgirl ass silly in my pokemon cosplay.mp4') +
+  linkedVideo('/r34/phub/large/TITFUCK Masterclass.mp4') +
+  linkedVideo('/r34/phub/large/[PornhubFans 480p] My Stepmother Picks Me Up After University 2.mp4') +
+"",
+
+header2("Large Video 2") +
+  linkedVideo('/r34/phub/large/[pornhubdownloader.io]_720P_4000K_16372285.mp4') +
+  linkedVideo('/r34/phub/large/[pornhubdownloader.io]_720P_4000K_438382601.mp4') +
+  linkedVideo('/r34/phub/large/[pornhubdownloader.io]_720P_4000K_442549541.mp4') +
+  linkedVideo('/r34/phub/large/[pornhubdownloader.io]_720P_4000K_442601561.mp4') +
+  linkedVideo('/r34/phub/large/[pornhubdownloader.io]_720P_4000K_458549051.mp4') +
+  linkedVideo('/r34/phub/large/[pornhubdownloader.io]_720P_4000K_464305995.mp4') +
+"",
+
+header2("Large Video 3") +
   "",
 
 ]
@@ -1272,6 +1446,10 @@ header2("Video 2") +
 
 header2("Video 3") +
   linkedVideo('/r34/pokemon/ff0922bc104a746a7683e068db416ed3.mp4') +
+  "",
+
+  header2("Large Videos") +
+  linkedVideo('/r34/pokemon/large/6692966727181bf2a819fe0cbdf7592a.mp4') +
   "",
 
 ]
@@ -2080,6 +2258,10 @@ header2("Audio 3") +
   linkedAudio('/r34/shibby/[F4M] - V.A.C.B.E.D - [Script Fill][broken]_[Fdom][ASMR][Hypnosis]_[Slave Mode][Forced Orgasm][Latex][Vacbed][HFO][Snaps].mp3') +
   "",
 
+  header2("Large Audio") +
+  linkedAudio('/r34/shibby/large/[F4M] - Divinity\'s Corruption - [Script Fill][broken]_[Fdom][Hypnosis][ASMR].mp3') +
+  "",
+
 ]
 
 let autogen_tenk = [
@@ -2535,6 +2717,11 @@ let autogen_vocaloid = [
   linkedVideo('/r34/vocaloid/5ec746be03aed9d5acdb40b6d2da5d86.mp4') +
   linkedVideo('/r34/vocaloid/eaef8b539adca6f7370c4e5bb689a32c.mp4') +
   linkedVideo('/r34/vocaloid/f055fa442137855e2c82af3b8fc38d59.mp4') +
+  "",
+
+  header2("Large Videos") +
+  linkedVideo('/r34/vocaloid/large/0564b3cb8b58055592879edf386d854a.mp4') +
+  linkedVideo('/r34/vocaloid/large/dd9ed60005744a7c72b7e60092e212ff.mp4') +
   "",
 
 ]
