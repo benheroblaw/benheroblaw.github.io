@@ -18,7 +18,6 @@ let autogen_pages = [
   addLink('/autogen/r34/dragon-maid.html', 'dragon-maid') +
   addLink('/autogen/r34/drunken-goddess-reflux.html', 'drunken-goddess-reflux') +
   addLink('/autogen/r34/edith-is-dead.html', 'edith-is-dead') +
-  addLink('/autogen/r34/enrane.html', 'enrane') +
   addLink('/autogen/r34/guilty-gear.html', 'guilty-gear') +
   addLink('/autogen/r34/hard-degen.html', 'hard-degen') +
   addLink('/autogen/r34/hentai.html', 'hentai') +
@@ -546,13 +545,6 @@ let autogen_edith_is_dead = [
 
   header2("Videos") +
   linkedVideo('/r34/edith-is-dead/edith-is-dead.bsky.social-3m2osj6zgg22q.mp4') +
-  "",
-
-]
-
-let autogen_enrane = [
-  header2("Videos") +
-  linkedVideo('/r34/enrane/xipa goatchan 10sloop.mp4') +
   "",
 
 ]
