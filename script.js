@@ -1480,6 +1480,9 @@ document.addEventListener("DOMContentLoaded", function() {
       element.style.userSelect = 'none'
     })
     qSelA('video').forEach(element => {
+      element.durationchange = () => {
+        setCookie(document. element.src)
+      }
       element.onkeydown = event => {
         if (event.key === 'F' || event.key === 'f') {
           if (document.fullscreenElement) {
